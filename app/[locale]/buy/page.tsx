@@ -301,7 +301,7 @@ export default async function BuyPage({
 							</li>
 							<li>
 								<a
-									href="https://fiat2bitcoin.com/resources/quote-comparison-methodology"
+									href="https://fiat2bitcoin.com/resources/quote-comparison-methodology#worked-example"
 									target="_blank"
 									rel="noopener noreferrer"
 								>
