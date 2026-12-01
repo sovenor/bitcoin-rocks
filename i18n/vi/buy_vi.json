@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "vi"
 	},
 	"buy_bitcoin_guide": "Cách mua Bitcoin",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — Trung bình hóa giá theo đô la chỉ dành cho Bitcoin",
 	"sources_river": "River — Mua, đào và lưu ký Bitcoin chỉ dành cho Bitcoin",
 	"sources_coinatmradar": "Coin ATM Radar — Danh bạ ATM Bitcoin trên toàn thế giới",
-	"sources_bisq": "Bisq — Sàn giao dịch Bitcoin phi tập trung ngang hàng"
+	"sources_bisq": "Bisq — Sàn giao dịch Bitcoin phi tập trung ngang hàng",
+	"buy_cost_tip_label": "Mẹo",
+	"buy_cost_tip": "Khi so sánh các ưu đãi, hãy xem tổng chi phí — giá cộng với mọi khoản phí riêng — và lượng Bitcoin bạn thực sự nhận được, chứ không chỉ giá quảng cáo.",
+	"buy_cost_tip_link": "Xem ví dụ minh họa",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — Cách so sánh báo giá mua Bitcoin"
 }

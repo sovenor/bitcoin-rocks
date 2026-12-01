@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "bg"
 	},
 	"buy_bitcoin_guide": "Как да купите Bitcoin",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — доларно осредняване на разходите само за Bitcoin",
 	"sources_river": "River — покупка, добив и съхранение само за Bitcoin",
 	"sources_coinatmradar": "Coin ATM Radar — глобален каталог на Bitcoin банкомати",
-	"sources_bisq": "Bisq — децентрализирана peer-to-peer Bitcoin борса"
+	"sources_bisq": "Bisq — децентрализирана peer-to-peer Bitcoin борса",
+	"buy_cost_tip_label": "Съвет",
+	"buy_cost_tip": "Когато сравнявате оферти, гледайте общата цена — цената плюс всички отделни такси — и колко Bitcoin реално получавате, а не само обявената цена.",
+	"buy_cost_tip_link": "Вижте разработен пример",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — Как да сравнявате оферти за покупка на Bitcoin"
 }

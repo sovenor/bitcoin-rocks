@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "eu"
 	},
 	"buy_bitcoin_guide": "Nola erosi Bitcoin",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — Bitcoin soilik dolar-kostuaren bataz bestekoa (DCA)",
 	"sources_river": "River — Bitcoin soilik erosketa, meatzaritza eta zaintza",
 	"sources_coinatmradar": "Coin ATM Radar — Bitcoin kutxazainen direktorio globala",
-	"sources_bisq": "Bisq — deszentralizatutako peer-to-peer Bitcoin burtsa"
+	"sources_bisq": "Bisq — deszentralizatutako peer-to-peer Bitcoin burtsa",
+	"buy_cost_tip_label": "Aholkua",
+	"buy_cost_tip": "Eskaintzak alderatzean, begiratu kostu osoari — prezioa gehi aparteko kuotak — eta benetan zenbat Bitcoin jasotzen duzun, ez iragarritako prezioari soilik.",
+	"buy_cost_tip_link": "Ikusi adibide landu bat",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — Nola alderatu Bitcoin erosteko aurrekontuak"
 }

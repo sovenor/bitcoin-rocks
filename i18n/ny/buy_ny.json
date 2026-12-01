@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "ny"
 	},
 	"buy_bitcoin_guide": "Momwe mungagulire Bitcoin",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — Kugulitsa kwa dola pa nthawi yokhayo kwa Bitcoin",
 	"sources_river": "River — Kugula, kuthamanga, ndi kusunga Bitcoin yokha",
 	"sources_coinatmradar": "Coin ATM Radar — Mndandanda wa Bitcoin ATM padziko lonse",
-	"sources_bisq": "Bisq — Exchange ya peer-to-peer yopanda wolamulira"
+	"sources_bisq": "Bisq — Exchange ya peer-to-peer yopanda wolamulira",
+	"buy_cost_tip_label": "Malangizo",
+	"buy_cost_tip": "Mukamayerekeza zopereka, yang'anani mtengo wonse — mtengo kuphatikiza ndalama zina zilizonse zosiyana — ndi kuchuluka kwa Bitcoin komwe mumalandira kwenikweni, osati mtengo wolengezedwa wokha.",
+	"buy_cost_tip_link": "Onani chitsanzo chowerengedwa",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — Momwe mungayerekezere mitengo yogulira Bitcoin"
 }

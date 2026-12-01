@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "uz"
 	},
 	"buy_bitcoin_guide": "Bitcoinni qanday sotib olish kerak",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — faqat Bitcoinga ixtisoslashgan dollar xarajat oʻrtachalashtirish",
 	"sources_river": "River — faqat Bitcoinga ixtisoslashgan sotib olish, maydanlash va saqlash",
 	"sources_coinatmradar": "Coin ATM Radar — butun dunyo Bitcoin bankomatlari katalogi",
-	"sources_bisq": "Bisq — markazsizlashtirilgan tengdosh-dan-tengdoshga Bitcoin birzhasi"
+	"sources_bisq": "Bisq — markazsizlashtirilgan tengdosh-dan-tengdoshga Bitcoin birzhasi",
+	"buy_cost_tip_label": "Maslahat",
+	"buy_cost_tip": "Takliflarni solishtirganda faqat e'lon qilingan narxga emas, umumiy xarajatga — narx va har qanday alohida to'lovlar — hamda aslida qancha Bitcoin olishingizga qarang.",
+	"buy_cost_tip_link": "Hisoblangan misolni ko'ring",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — Bitcoin sotib olish takliflarini qanday solishtirish mumkin"
 }

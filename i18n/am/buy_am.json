@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "am"
 	},
 	"buy_bitcoin_guide": "ቢትኮይን እንዴት መግዛት እንደሚቻል",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — ቢትኮይን-ብቻ የዶላር-ወጪ አማካይ ኢንቨስትመንት",
 	"sources_river": "River — ቢትኮይን-ብቻ መግዣ፣ ማዕድን ማውጣት፣ እና ቁጥጥር",
 	"sources_coinatmradar": "Coin ATM Radar — ዓለም አቀፍ የቢትኮይን ATM ማውጫ",
-	"sources_bisq": "Bisq — ያልተማከለ ከእኩያ-ወደ-እኩያ የቢትኮይን ኤክስቼንጅ"
+	"sources_bisq": "Bisq — ያልተማከለ ከእኩያ-ወደ-እኩያ የቢትኮይን ኤክስቼንጅ",
+	"buy_cost_tip_label": "ጠቃሚ ምክር",
+	"buy_cost_tip": "ቅናሾችን ስታወዳድሩ፣ የተገለጸውን ዋጋ ብቻ ሳይሆን ጠቅላላ ወጪውን — ዋጋው እና ማንኛውም የተለየ ክፍያ — እና በእርግጥ ምን ያህል ቢትኮይን እንደምታገኙ ይመልከቱ።",
+	"buy_cost_tip_link": "የተሠራ ምሳሌ ይመልከቱ",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — የቢትኮይን ግዢ ዋጋ ጥቅሶችን እንዴት ማወዳደር እንደሚቻል"
 }

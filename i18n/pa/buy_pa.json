@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "pa"
 	},
 	"buy_bitcoin_guide": "ਬਿਟਕੌਇਨ ਕਿਵੇਂ ਖ਼ਰੀਦਣਾ ਹੈ",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — ਸਿਰਫ਼ ਬਿਟਕੌਇਨ ਡਾਲਰ-ਕੌਸਟ ਔਸਤਨ (DCA)",
 	"sources_river": "River — ਸਿਰਫ਼ ਬਿਟਕੌਇਨ ਖ਼ਰੀਦੋ, ਮਾਈਨ ਅਤੇ ਰੱਖੋ",
 	"sources_coinatmradar": "Coin ATM Radar — ਬਿਟਕੌਇਨ ATM ਦੀ ਵਿਸ਼ਵਵਿਆਪੀ ਡਾਇਰੈਕਟਰੀ",
-	"sources_bisq": "Bisq — ਵਿਕੇਂਦਰੀਕ੍ਰਿਤ ਪੀਅਰ-ਟੂ-ਪੀਅਰ ਬਿਟਕੌਇਨ ਐਕਸਚੇਂਜ"
+	"sources_bisq": "Bisq — ਵਿਕੇਂਦਰੀਕ੍ਰਿਤ ਪੀਅਰ-ਟੂ-ਪੀਅਰ ਬਿਟਕੌਇਨ ਐਕਸਚੇਂਜ",
+	"buy_cost_tip_label": "ਸੁਝਾਅ",
+	"buy_cost_tip": "ਪੇਸ਼ਕਸ਼ਾਂ ਦੀ ਤੁਲਨਾ ਕਰਦੇ ਸਮੇਂ ਸਿਰਫ਼ ਦਿਖਾਈ ਗਈ ਕੀਮਤ ਨਹੀਂ, ਸਗੋਂ ਕੁੱਲ ਲਾਗਤ — ਕੀਮਤ ਅਤੇ ਕੋਈ ਵੀ ਵੱਖਰੀ ਫ਼ੀਸ — ਅਤੇ ਤੁਹਾਨੂੰ ਅਸਲ ਵਿੱਚ ਕਿੰਨਾ ਬਿਟਕੌਇਨ ਮਿਲਦਾ ਹੈ, ਇਹ ਦੇਖੋ।",
+	"buy_cost_tip_link": "ਇੱਕ ਹੱਲ ਕੀਤੀ ਉਦਾਹਰਨ ਦੇਖੋ",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — ਬਿਟਕੌਇਨ ਖਰੀਦ ਦੇ ਕੋਟੇਸ਼ਨਾਂ ਦੀ ਤੁਲਨਾ ਕਿਵੇਂ ਕਰੀਏ"
 }

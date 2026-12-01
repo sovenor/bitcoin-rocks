@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "ar"
 	},
 	"buy_bitcoin_guide": "كيفية شراء البيتكوين",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — متوسط التكلفة بالدولار للبيتكوين فقط",
 	"sources_river": "River — شراء وتعدين وحفظ البيتكوين فقط",
 	"sources_coinatmradar": "Coin ATM Radar — دليل عالمي لأجهزة الصراف الآلي للبيتكوين",
-	"sources_bisq": "Bisq — منصة تبادل بيتكوين لامركزية من نظير إلى نظير"
+	"sources_bisq": "Bisq — منصة تبادل بيتكوين لامركزية من نظير إلى نظير",
+	"buy_cost_tip_label": "نصيحة",
+	"buy_cost_tip": "عند مقارنة العروض، انظر إلى التكلفة الإجمالية — السعر بالإضافة إلى أي رسوم منفصلة — وكمية البيتكوين التي تحصل عليها فعلاً، وليس السعر المعلن فقط.",
+	"buy_cost_tip_link": "شاهد مثالاً عملياً",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — كيفية مقارنة عروض أسعار شراء البيتكوين"
 }

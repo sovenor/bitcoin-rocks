@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "nb"
 	},
 	"buy_bitcoin_guide": "Slik kjøper du Bitcoin",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — Bitcoin-only dollar-cost averaging",
 	"sources_river": "River — Bitcoin-only kjøp, mining og oppbevaring",
 	"sources_coinatmradar": "Coin ATM Radar — verdensomspennende katalog over Bitcoin-minibanker",
-	"sources_bisq": "Bisq — desentralisert peer-to-peer Bitcoin-børs"
+	"sources_bisq": "Bisq — desentralisert peer-to-peer Bitcoin-børs",
+	"buy_cost_tip_label": "Tips",
+	"buy_cost_tip": "Når du sammenligner tilbud, se på totalkostnaden — prisen pluss eventuelle separate gebyrer — og hvor mye Bitcoin du faktisk får, ikke bare den annonserte prisen.",
+	"buy_cost_tip_link": "Se et utregnet eksempel",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — Slik sammenligner du tilbud på kjøp av Bitcoin"
 }

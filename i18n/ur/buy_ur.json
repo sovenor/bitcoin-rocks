@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "ur"
 	},
 	"buy_bitcoin_guide": "Bitcoin کیسے خریدیں",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — صرف Bitcoin ڈالر کی اوسط لاگت کا طریقہ",
 	"sources_river": "River — صرف Bitcoin خریداری، کان کنی اور حفاظت",
 	"sources_coinatmradar": "Coin ATM Radar — عالمی Bitcoin ATM ڈائریکٹری",
-	"sources_bisq": "Bisq — وکندریقرت پیئر ٹو پیئر Bitcoin ایکسچینج"
+	"sources_bisq": "Bisq — وکندریقرت پیئر ٹو پیئر Bitcoin ایکسچینج",
+	"buy_cost_tip_label": "مشورہ",
+	"buy_cost_tip": "پیشکشوں کا موازنہ کرتے وقت صرف اشتہاری قیمت نہیں بلکہ کل لاگت — قیمت کے ساتھ کوئی بھی الگ فیس — اور یہ دیکھیں کہ آپ کو حقیقت میں کتنا Bitcoin ملتا ہے۔",
+	"buy_cost_tip_link": "ایک حل شدہ مثال دیکھیں",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — Bitcoin خریداری کے کوٹیشنز کا موازنہ کیسے کریں"
 }

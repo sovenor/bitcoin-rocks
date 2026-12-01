@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "zh"
 	},
 	"buy_bitcoin_guide": "如何购买比特币",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin —— 仅限比特币的美元成本平均法",
 	"sources_river": "River —— 仅限比特币的购买、挖矿和托管服务",
 	"sources_coinatmradar": "Coin ATM Radar —— 全球比特币 ATM 目录",
-	"sources_bisq": "Bisq —— 去中心化的点对点比特币交易所"
+	"sources_bisq": "Bisq —— 去中心化的点对点比特币交易所",
+	"buy_cost_tip_label": "提示",
+	"buy_cost_tip": "比较报价时，请关注总成本——价格加上任何单独收取的费用——以及您实际能获得多少比特币，而不仅仅是标价。",
+	"buy_cost_tip_link": "查看计算示例",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — 如何比较比特币购买报价"
 }

@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "af"
 	},
 	"buy_bitcoin_guide": "Hoe om Bitcoin te koop",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — Bitcoin-gerigte dollarkostegemiddelde-belegging",
 	"sources_river": "River — Bitcoin-gerigte koop, mynbou en bewaring",
 	"sources_coinatmradar": "Coin ATM Radar — Wêreldwye Bitcoin-ATM-gids",
-	"sources_bisq": "Bisq — Gedesentraliseerde eweknie-tot-eweknie Bitcoin-beurs"
+	"sources_bisq": "Bisq — Gedesentraliseerde eweknie-tot-eweknie Bitcoin-beurs",
+	"buy_cost_tip_label": "Wenk",
+	"buy_cost_tip": "Wanneer jy aanbiedinge vergelyk, kyk na die totale koste — die prys plus enige afsonderlike fooie — en hoeveel Bitcoin jy werklik kry, nie net die opskrifprys nie.",
+	"buy_cost_tip_link": "Sien 'n uitgewerkte voorbeeld",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — Hoe om Bitcoin-aankoopkwotasies te vergelyk"
 }

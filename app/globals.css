@@ -2639,6 +2639,19 @@ a.buy-platform-card:hover .buy-platform-cta::after {
 	}
 }
 
+/* ── Step 3: total-cost comparison tip under the platform cards ─── */
+.buy-cost-tip {
+	font-family: var(--font-proxima);
+	font-size: 16px;
+	line-height: 24px;
+	color: var(--color-fg-muted);
+	margin: 18px 0 0 0;
+}
+.buy-cost-tip strong {
+	color: var(--color-fg);
+	font-weight: 600;
+}
+
 /* ── Step 4: storage guidance card ──────────────────────────────── */
 .buy-storage-card {
 	background: var(--color-surface);

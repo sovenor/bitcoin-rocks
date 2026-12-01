@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "bn"
 	},
 	"buy_bitcoin_guide": "Bitcoin কীভাবে কিনবেন",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — শুধুমাত্র-Bitcoin ডলার-কস্ট অ্যাভারেজিং",
 	"sources_river": "River — শুধুমাত্র-Bitcoin ক্রয়, মাইনিং এবং সঞ্চয়",
 	"sources_coinatmradar": "Coin ATM Radar — Bitcoin ATM-এর বৈশ্বিক ডিরেক্টরি",
-	"sources_bisq": "Bisq — বিকেন্দ্রীভূত পিয়ার-টু-পিয়ার Bitcoin এক্সচেঞ্জ"
+	"sources_bisq": "Bisq — বিকেন্দ্রীভূত পিয়ার-টু-পিয়ার Bitcoin এক্সচেঞ্জ",
+	"buy_cost_tip_label": "টিপ",
+	"buy_cost_tip": "অফার তুলনা করার সময় শুধু প্রদর্শিত দাম নয়, মোট খরচ — দাম এবং যেকোনো আলাদা ফি — আর আপনি আসলে কতটা Bitcoin পাচ্ছেন তা দেখুন।",
+	"buy_cost_tip_link": "একটি কার্যকর উদাহরণ দেখুন",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — Bitcoin কেনার দর কীভাবে তুলনা করবেন"
 }

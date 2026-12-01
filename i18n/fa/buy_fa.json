@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "fa"
 	},
 	"buy_bitcoin_guide": "چگونه بیت‌کوین بخریم",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — میانگین هزینه دلاری فقط بیت‌کوین (DCA)",
 	"sources_river": "River — خرید، استخراج و نگهداری فقط بیت‌کوین",
 	"sources_coinatmradar": "Coin ATM Radar — دایرکتوری جهانی دستگاه‌های خودپرداز بیت‌کوین",
-	"sources_bisq": "Bisq — صرافی غیرمتمرکز نظیر به نظیر بیت‌کوین"
+	"sources_bisq": "Bisq — صرافی غیرمتمرکز نظیر به نظیر بیت‌کوین",
+	"buy_cost_tip_label": "نکته",
+	"buy_cost_tip": "هنگام مقایسه پیشنهادها، به هزینه کل — قیمت به‌علاوه هر کارمزد جداگانه — و مقدار بیت‌کوینی که واقعاً دریافت می‌کنید نگاه کنید، نه فقط قیمت اعلام‌شده.",
+	"buy_cost_tip_link": "یک مثال حل‌شده را ببینید",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — نحوه مقایسه قیمت‌های پیشنهادی خرید بیت‌کوین"
 }

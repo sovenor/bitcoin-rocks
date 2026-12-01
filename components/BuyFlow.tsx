@@ -275,6 +275,19 @@ export function BuyFlow({ walletsHref, children }: Props) {
 							</a>
 						))}
 					</div>
+
+					<p className="buy-cost-tip">
+						<strong>{t("buy_cost_tip_label")}:</strong>{" "}
+						{t("buy_cost_tip")}{" "}
+						<a
+							href="https://fiat2bitcoin.com/resources/quote-comparison-methodology#worked-example"
+							target="_blank"
+							rel="noopener noreferrer"
+							className="body-link"
+						>
+							{t("buy_cost_tip_link")}
+						</a>
+					</p>
 				</div>
 			</div>
 

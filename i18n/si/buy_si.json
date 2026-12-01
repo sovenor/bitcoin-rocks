@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "si"
 	},
 	"buy_bitcoin_guide": "Bitcoin මිලදී ගන්නේ කෙසේද",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — Bitcoin පමණක් ඩොලර්-පිරිවැය සාමාන්‍යකරණය",
 	"sources_river": "River — Bitcoin පමණක් මිලදී ගැනීම, පතල් කැණීම සහ ඉතුරු කිරීම",
 	"sources_coinatmradar": "Coin ATM Radar — Bitcoin ATM ගෝලීය නාමාවලිය",
-	"sources_bisq": "Bisq — විමධ්‍යගත සම සම Bitcoin හුවමාරුව"
+	"sources_bisq": "Bisq — විමධ්‍යගත සම සම Bitcoin හුවමාරුව",
+	"buy_cost_tip_label": "ඉඟිය",
+	"buy_cost_tip": "දීමනා සසඳන විට, ප්‍රචාරය කළ මිල පමණක් නොව, මුළු පිරිවැය — මිල සහ ඕනෑම වෙනම ගාස්තුවක් — සහ ඔබට ඇත්තටම ලැබෙන Bitcoin ප්‍රමාණය බලන්න.",
+	"buy_cost_tip_link": "විසඳූ උදාහරණයක් බලන්න",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — Bitcoin මිලදී ගැනීමේ මිල ගණන් සසඳන ආකාරය"
 }

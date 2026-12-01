@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "hu"
 	},
 	"buy_bitcoin_guide": "Hogyan vásárolj Bitcoint",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — Bitcoin költségátlagolásos befektetés (DCA)",
 	"sources_river": "River — vásárolj, bányássz és tarts kizárólag Bitcoint",
 	"sources_coinatmradar": "Coin ATM Radar — Bitcoin bankautomaták globális katalógusa",
-	"sources_bisq": "Bisq — decentralizált peer-to-peer Bitcoin tőzsde"
+	"sources_bisq": "Bisq — decentralizált peer-to-peer Bitcoin tőzsde",
+	"buy_cost_tip_label": "Tipp",
+	"buy_cost_tip": "Ajánlatok összehasonlításakor a teljes költséget nézd — az árat és az esetleges külön díjakat —, valamint azt, hogy ténylegesen mennyi Bitcoint kapsz, ne csak a hirdetett árat.",
+	"buy_cost_tip_link": "Nézz meg egy kidolgozott példát",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — Hogyan hasonlítsd össze a Bitcoin-vásárlási ajánlatokat"
 }

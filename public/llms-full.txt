@@ -438,6 +438,8 @@ There are two main ways to buy Bitcoin: with a bank transfer or with cash. Each 
 
 Recommended platforms vary by country. Examples include Strike, Swan Bitcoin, River, Kraken, Relai, and Bisq (decentralized peer-to-peer exchange for private trading without KYC).
 
+Tip: When comparing offers, look at the total cost — the price plus any separate fees — and how much Bitcoin you actually get, not just the headline price. Worked example: https://fiat2bitcoin.com/resources/quote-comparison-methodology#worked-example
+
 ### Step 4: Store Your Bitcoin Safely
 
 After buying Bitcoin, the most important step is to move it to your own wallet where you control the private keys.

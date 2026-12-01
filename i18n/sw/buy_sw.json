@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "sw"
 	},
 	"buy_bitcoin_guide": "Jinsi ya kununua Bitcoin",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — Wastani wa gharama kwa dola wa Bitcoin pekee",
 	"sources_river": "River — Ununuzi, uchimbaji, na uhifadhi wa Bitcoin pekee",
 	"sources_coinatmradar": "Coin ATM Radar — Orodha ya kimataifa ya ATM za Bitcoin",
-	"sources_bisq": "Bisq — Soko lililogatuliwa la kubadilishana Bitcoin la rika kwa rika"
+	"sources_bisq": "Bisq — Soko lililogatuliwa la kubadilishana Bitcoin la rika kwa rika",
+	"buy_cost_tip_label": "Kidokezo",
+	"buy_cost_tip": "Unapolinganisha ofa, angalia gharama yote — bei pamoja na ada zozote tofauti — na kiasi cha Bitcoin unachopata kwa kweli, si bei iliyotangazwa pekee.",
+	"buy_cost_tip_link": "Tazama mfano uliofanyiwa kazi",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — Jinsi ya kulinganisha bei za ununuzi wa Bitcoin"
 }

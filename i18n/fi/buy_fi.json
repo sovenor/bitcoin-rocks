@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "fi"
 	},
 	"buy_bitcoin_guide": "Miten ostaa bitcoinia",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — vain bitcoinin dollarikeskiarvoistus (DCA)",
 	"sources_river": "River — vain bitcoinin osto, louhinta ja säilytys",
 	"sources_coinatmradar": "Coin ATM Radar — maailmanlaajuinen bitcoin-automaattien luettelo",
-	"sources_bisq": "Bisq — hajautettu vertaisverkko bitcoin-pörssi"
+	"sources_bisq": "Bisq — hajautettu vertaisverkko bitcoin-pörssi",
+	"buy_cost_tip_label": "Vinkki",
+	"buy_cost_tip": "Kun vertailet tarjouksia, katso kokonaiskustannusta — hintaa ja mahdollisia erillisiä maksuja — ja sitä, kuinka paljon Bitcoinia todella saat, älä pelkkää mainostettua hintaa.",
+	"buy_cost_tip_link": "Katso laskettu esimerkki",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — Kuinka vertailla Bitcoinin ostotarjouksia"
 }

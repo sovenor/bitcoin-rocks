@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "pl"
 	},
 	"buy_bitcoin_guide": "Jak kupić Bitcoina",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — uśrednianie kosztu zakupu (DCA) tylko dla Bitcoina",
 	"sources_river": "River — zakup, wydobycie i przechowywanie tylko Bitcoina",
 	"sources_coinatmradar": "Coin ATM Radar — światowy katalog bankomatów Bitcoin",
-	"sources_bisq": "Bisq — zdecentralizowana giełda Bitcoina peer-to-peer"
+	"sources_bisq": "Bisq — zdecentralizowana giełda Bitcoina peer-to-peer",
+	"buy_cost_tip_label": "Wskazówka",
+	"buy_cost_tip": "Porównując oferty, patrz na całkowity koszt — cenę plus wszelkie osobne opłaty — i na to, ile Bitcoina faktycznie dostajesz, a nie tylko na reklamowaną cenę.",
+	"buy_cost_tip_link": "Zobacz przykład z obliczeniami",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — Jak porównywać oferty zakupu Bitcoina"
 }

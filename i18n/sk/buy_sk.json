@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "sk"
 	},
 	"buy_bitcoin_guide": "Ako kúpiť Bitcoin",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — dolar-cost averaging iba pre Bitcoin",
 	"sources_river": "River — nákup, ťažba a úschova iba Bitcoinu",
 	"sources_coinatmradar": "Coin ATM Radar — celosvetový adresár Bitcoin bankomatov",
-	"sources_bisq": "Bisq — decentralizovaná peer-to-peer zmenáreň Bitcoinu"
+	"sources_bisq": "Bisq — decentralizovaná peer-to-peer zmenáreň Bitcoinu",
+	"buy_cost_tip_label": "Rada",
+	"buy_cost_tip": "Pri porovnávaní ponúk sledujte celkové náklady — cenu plus prípadné samostatné poplatky — a koľko Bitcoinu skutočne dostanete, nie len inzerovanú cenu.",
+	"buy_cost_tip_link": "Pozrite si vzorový príklad",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — Ako porovnávať ponuky na nákup Bitcoinu"
 }
