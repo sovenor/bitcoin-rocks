@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-03",
+		"last-updated": "2026-11-30",
 		"locale": "tl"
 	},
 	"home_nav_learn": "Matuto",
@@ -91,6 +91,7 @@
 	"home_card_label_get_started_1": "Mga pangunahing kaalaman para sa baguhan",
 	"home_card_label_get_started_2": "Ang iyong unang wallet",
 	"home_card_label_get_started_3": "Bumili ng Bitcoin",
+	"home_card_label_get_started_4": "Libreng mga kurso",
 	"home_link_title_inflation": "Walang Inflation ang Bitcoin",
 	"home_link_title_bank_runs": "Walang Bank Run ang Bitcoin",
 	"home_link_title_gold": "Bitcoin vs Gold",
@@ -148,6 +149,7 @@
 	"home_link_title_get_started_1": "Matuto ng mga pangunahing kaalaman sa Bitcoin",
 	"home_link_title_get_started_2": "Kumuha ng iyong unang Bitcoin Wallet",
 	"home_link_title_get_started_3": "Paano Bumili ng Bitcoin",
+	"home_link_title_get_started_4": "Matuto ng Bitcoin nang hakbang-hakbang, mula baguhan hanggang bihasa",
 	"home_link_author_bitcoin_rocks": "bitcoin.rocks",
 	"home_link_author_youtube": "YouTube",
 	"home_link_author_cic": "Compound Inflation Calculator",
@@ -176,6 +178,7 @@
 	"home_link_author_lightning_address": "LightningAddress.com",
 	"home_link_author_arman_the_parman": "Arman The Parman",
 	"home_link_author_bitcoin_explorama": "Bitcoin Explorama",
+	"home_link_author_parachutes_btc": "parachutesBTC",
 	"home_link_author_mempool_space": "Mempool.space",
 	"home_card_label_self_custody_4": "Huling-paraang backup",
 	"home_link_title_self_custody_4": "Paano Iimbak ang Bitcoin sa Iyong Utak"

@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-03",
+		"last-updated": "2026-11-30",
 		"locale": "ta"
 	},
 	"home_nav_learn": "கற்றுக்கொள்ளுங்கள்",
@@ -91,6 +91,7 @@
 	"home_card_label_get_started_1": "தொடக்க அடிப்படைகள்",
 	"home_card_label_get_started_2": "உங்கள் முதல் பணப்பை",
 	"home_card_label_get_started_3": "Bitcoin வாங்கவும்",
+	"home_card_label_get_started_4": "இலவச பாடநெறிகள்",
 	"home_link_title_inflation": "பிட்காயினுக்கு பணவீக்கம் இல்லை",
 	"home_link_title_bank_runs": "பிட்காயினுக்கு வங்கி ரன்கள் இல்லை",
 	"home_link_title_gold": "பிட்காயின் எதிர் தங்கம்",
@@ -148,6 +149,7 @@
 	"home_link_title_get_started_1": "பிட்காயினின் அடிப்படைகளை அறியவும்",
 	"home_link_title_get_started_2": "உங்கள் முதல் பிட்காயின் வாலெட்டைப் பெறுங்கள்",
 	"home_link_title_get_started_3": "பிட்காயின் வாங்குவது எப்படி",
+	"home_link_title_get_started_4": "பிட்காயினை தொடக்க நிலையிலிருந்து மேம்பட்ட நிலை வரை படிப்படியாகக் கற்றுக்கொள்ளுங்கள்",
 	"home_link_author_bitcoin_rocks": "bitcoin.rocks",
 	"home_link_author_youtube": "YouTube",
 	"home_link_author_cic": "Compound Inflation Calculator",
@@ -176,6 +178,7 @@
 	"home_link_author_lightning_address": "LightningAddress.com",
 	"home_link_author_arman_the_parman": "Arman The Parman",
 	"home_link_author_bitcoin_explorama": "Bitcoin Explorama",
+	"home_link_author_parachutes_btc": "parachutesBTC",
 	"home_link_author_mempool_space": "Mempool.space",
 	"home_card_label_self_custody_4": "கடைசி வழி காப்புப் பிரதி",
 	"home_link_title_self_custody_4": "உங்கள் மூளையில் Bitcoin-ஐ எவ்வாறு சேமிப்பது"

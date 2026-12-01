@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-03",
+		"last-updated": "2026-11-30",
 		"locale": "ja"
 	},
 	"home_nav_learn": "学ぶ",
@@ -91,6 +91,7 @@
 	"home_card_label_get_started_1": "初心者向け基礎",
 	"home_card_label_get_started_2": "最初のウォレット",
 	"home_card_label_get_started_3": "ビットコインを買う",
+	"home_card_label_get_started_4": "無料コース",
 	"home_link_title_inflation": "ビットコインにはインフレがない",
 	"home_link_title_bank_runs": "ビットコインには取り付け騒ぎがない",
 	"home_link_title_gold": "ビットコイン vs 金",
@@ -148,6 +149,7 @@
 	"home_link_title_get_started_1": "ビットコインの基本を学ぶ",
 	"home_link_title_get_started_2": "最初のビットコインウォレットを入手する",
 	"home_link_title_get_started_3": "ビットコインの購入方法",
+	"home_link_title_get_started_4": "ビットコインを初心者から上級者まで段階的に学ぶ",
 	"home_link_author_bitcoin_rocks": "bitcoin.rocks",
 	"home_link_author_youtube": "YouTube",
 	"home_link_author_cic": "複利インフレ計算機",
@@ -176,6 +178,7 @@
 	"home_link_author_lightning_address": "LightningAddress.com",
 	"home_link_author_arman_the_parman": "Arman The Parman",
 	"home_link_author_bitcoin_explorama": "Bitcoin Explorama",
+	"home_link_author_parachutes_btc": "parachutesBTC",
 	"home_link_author_mempool_space": "Mempool.space",
 	"home_card_label_self_custody_4": "最後の手段のバックアップ",
 	"home_link_title_self_custody_4": "ビットコインを頭の中に保管する方法"

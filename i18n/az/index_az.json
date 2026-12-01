@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-03",
+		"last-updated": "2026-11-30",
 		"locale": "az"
 	},
 	"home_nav_learn": "Öyrən",
@@ -91,6 +91,7 @@
 	"home_card_label_get_started_1": "Başlanğıc əsasları",
 	"home_card_label_get_started_2": "İlk pulqabınız",
 	"home_card_label_get_started_3": "Bitcoin alın",
+	"home_card_label_get_started_4": "Pulsuz kurslar",
 	"home_link_title_inflation": "Bitcoin-də İnflyasiya Yoxdur",
 	"home_link_title_bank_runs": "Bitcoin-də Bank Qaçışları Yoxdur",
 	"home_link_title_gold": "Bitcoin vs Qızıl",
@@ -148,6 +149,7 @@
 	"home_link_title_get_started_1": "Bitcoin-in əsaslarını öyrənin",
 	"home_link_title_get_started_2": "İlk Bitcoin Pul Kisənizi əldə edin",
 	"home_link_title_get_started_3": "Bitcoin Necə Almaq Olar",
+	"home_link_title_get_started_4": "Bitcoin-i addım-addım öyrənin: başlanğıcdan qabaqcıl səviyyəyə qədər",
 	"home_link_author_bitcoin_rocks": "bitcoin.rocks",
 	"home_link_author_youtube": "YouTube",
 	"home_link_author_cic": "Mürəkkəb İnflyasiya Kalkulyatoru",
@@ -176,6 +178,7 @@
 	"home_link_author_lightning_address": "LightningAddress.com",
 	"home_link_author_arman_the_parman": "Arman The Parman",
 	"home_link_author_bitcoin_explorama": "Bitcoin Explorama",
+	"home_link_author_parachutes_btc": "parachutesBTC",
 	"home_link_author_mempool_space": "Mempool.space",
 	"home_card_label_self_custody_4": "Son çarə ehtiyat nüsxə",
 	"home_link_title_self_custody_4": "Bitcoin-i beyninizdə necə saxlamaq olar"

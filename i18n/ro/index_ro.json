@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-03",
+		"last-updated": "2026-11-30",
 		"locale": "ro"
 	},
 	"home_nav_learn": "Învață",
@@ -91,6 +91,7 @@
 	"home_card_label_get_started_1": "Bazele pentru începători",
 	"home_card_label_get_started_2": "Primul tău portofel",
 	"home_card_label_get_started_3": "Cumpără Bitcoin",
+	"home_card_label_get_started_4": "Cursuri gratuite",
 	"home_link_title_inflation": "Bitcoin nu are inflație",
 	"home_link_title_bank_runs": "Bitcoin nu are crize bancare",
 	"home_link_title_gold": "Bitcoin vs Aur",
@@ -148,6 +149,7 @@
 	"home_link_title_get_started_1": "Învață bazele Bitcoin",
 	"home_link_title_get_started_2": "Obține primul tău portofel Bitcoin",
 	"home_link_title_get_started_3": "Cum să cumperi Bitcoin",
+	"home_link_title_get_started_4": "Învață Bitcoin pas cu pas, de la începător la avansat",
 	"home_link_author_bitcoin_rocks": "bitcoin.rocks",
 	"home_link_author_youtube": "YouTube",
 	"home_link_author_cic": "Calculator de Inflație Compusă",
@@ -176,6 +178,7 @@
 	"home_link_author_lightning_address": "LightningAddress.com",
 	"home_link_author_arman_the_parman": "Arman The Parman",
 	"home_link_author_bitcoin_explorama": "Bitcoin Explorama",
+	"home_link_author_parachutes_btc": "parachutesBTC",
 	"home_link_author_mempool_space": "Mempool.space",
 	"home_card_label_self_custody_4": "Backup de ultimă instanță",
 	"home_link_title_self_custody_4": "Cum să stochezi Bitcoin în creierul tău"

@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-03",
+		"last-updated": "2026-11-30",
 		"locale": "zh"
 	},
 	"home_nav_learn": "学习",
@@ -91,6 +91,7 @@
 	"home_card_label_get_started_1": "新手基础",
 	"home_card_label_get_started_2": "您的第一个钱包",
 	"home_card_label_get_started_3": "购买比特币",
+	"home_card_label_get_started_4": "免费课程",
 	"home_link_title_inflation": "比特币没有通胀",
 	"home_link_title_bank_runs": "比特币没有银行挤兑",
 	"home_link_title_gold": "比特币 vs 黄金",
@@ -148,6 +149,7 @@
 	"home_link_title_get_started_1": "学习比特币基础知识",
 	"home_link_title_get_started_2": "获取您的第一个比特币钱包",
 	"home_link_title_get_started_3": "如何购买比特币",
+	"home_link_title_get_started_4": "循序渐进学习比特币，从入门到进阶",
 	"home_link_author_bitcoin_rocks": "bitcoin.rocks",
 	"home_link_author_youtube": "YouTube",
 	"home_link_author_cic": "复合通胀计算器",
@@ -176,6 +178,7 @@
 	"home_link_author_lightning_address": "LightningAddress.com",
 	"home_link_author_arman_the_parman": "Arman The Parman",
 	"home_link_author_bitcoin_explorama": "Bitcoin Explorama",
+	"home_link_author_parachutes_btc": "parachutesBTC",
 	"home_link_author_mempool_space": "Mempool.space",
 	"home_card_label_self_custody_4": "最后一道防线",
 	"home_link_title_self_custody_4": "如何把比特币存进您的大脑"

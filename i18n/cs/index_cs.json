@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-03",
+		"last-updated": "2026-11-30",
 		"locale": "cs"
 	},
 	"home_nav_learn": "Vzdělávat se",
@@ -91,6 +91,7 @@
 	"home_card_label_get_started_1": "Základy pro začátečníky",
 	"home_card_label_get_started_2": "Vaše první peněženka",
 	"home_card_label_get_started_3": "Kupte Bitcoin",
+	"home_card_label_get_started_4": "Kurzy zdarma",
 	"home_link_title_inflation": "Bitcoin nemá inflaci",
 	"home_link_title_bank_runs": "Bitcoin nemá bankovní runy",
 	"home_link_title_gold": "Bitcoin vs Zlato",
@@ -148,6 +149,7 @@
 	"home_link_title_get_started_1": "Naučte se základy Bitcoinu",
 	"home_link_title_get_started_2": "Získejte svou první bitcoinovou peněženku",
 	"home_link_title_get_started_3": "Jak koupit Bitcoin",
+	"home_link_title_get_started_4": "Naučte se Bitcoin krok za krokem, od začátečníka po pokročilého",
 	"home_link_author_bitcoin_rocks": "bitcoin.rocks",
 	"home_link_author_youtube": "YouTube",
 	"home_link_author_cic": "Kalkulačka složené inflace",
@@ -176,6 +178,7 @@
 	"home_link_author_lightning_address": "LightningAddress.com",
 	"home_link_author_arman_the_parman": "Arman The Parman",
 	"home_link_author_bitcoin_explorama": "Bitcoin Explorama",
+	"home_link_author_parachutes_btc": "parachutesBTC",
 	"home_link_author_mempool_space": "Mempool.space",
 	"home_card_label_self_custody_4": "Záloha v krajním případě",
 	"home_link_title_self_custody_4": "Jak uchovávat Bitcoin ve své hlavě"

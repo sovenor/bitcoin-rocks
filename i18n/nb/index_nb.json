@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-03",
+		"last-updated": "2026-11-30",
 		"locale": "nb"
 	},
 	"home_nav_learn": "Lær",
@@ -91,6 +91,7 @@
 	"home_card_label_get_started_1": "Nybegynnergrunnlaget",
 	"home_card_label_get_started_2": "Din første lommebok",
 	"home_card_label_get_started_3": "Kjøp Bitcoin",
+	"home_card_label_get_started_4": "Gratis kurs",
 	"home_link_title_inflation": "Bitcoin har ikke inflasjon",
 	"home_link_title_bank_runs": "Bitcoin har ingen bankkriser",
 	"home_link_title_gold": "Bitcoin vs gull",
@@ -148,6 +149,7 @@
 	"home_link_title_get_started_1": "Lær det grunnleggende om Bitcoin",
 	"home_link_title_get_started_2": "Skaff deg din første Bitcoin-lommebok",
 	"home_link_title_get_started_3": "Hvordan kjøpe Bitcoin",
+	"home_link_title_get_started_4": "Lær Bitcoin steg for steg, fra nybegynner til viderekommen",
 	"home_link_author_bitcoin_rocks": "bitcoin.rocks",
 	"home_link_author_youtube": "YouTube",
 	"home_link_author_cic": "Kalkulator for sammensatt inflasjon",
@@ -176,6 +178,7 @@
 	"home_link_author_lightning_address": "LightningAddress.com",
 	"home_link_author_arman_the_parman": "Arman The Parman",
 	"home_link_author_bitcoin_explorama": "Bitcoin Explorama",
+	"home_link_author_parachutes_btc": "parachutesBTC",
 	"home_link_author_mempool_space": "Mempool.space",
 	"home_card_label_self_custody_4": "Sikkerhetskopi som siste utvei",
 	"home_link_title_self_custody_4": "Hvordan lagre Bitcoin i hjernen din"

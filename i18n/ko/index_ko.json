@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-03",
+		"last-updated": "2026-11-30",
 		"locale": "ko"
 	},
 	"home_nav_learn": "배우기",
@@ -91,6 +91,7 @@
 	"home_card_label_get_started_1": "초보자 기본",
 	"home_card_label_get_started_2": "첫 번째 지갑",
 	"home_card_label_get_started_3": "비트코인 구매",
+	"home_card_label_get_started_4": "무료 강좌",
 	"home_link_title_inflation": "비트코인에는 인플레이션이 없습니다",
 	"home_link_title_bank_runs": "비트코인에는 뱅크런이 없습니다",
 	"home_link_title_gold": "비트코인 vs 금",
@@ -148,6 +149,7 @@
 	"home_link_title_get_started_1": "비트코인의 기본을 배우세요",
 	"home_link_title_get_started_2": "첫 번째 비트코인 지갑을 만드세요",
 	"home_link_title_get_started_3": "비트코인 구매 방법",
+	"home_link_title_get_started_4": "비트코인을 초급부터 고급까지 단계별로 배우세요",
 	"home_link_author_bitcoin_rocks": "bitcoin.rocks",
 	"home_link_author_youtube": "YouTube",
 	"home_link_author_cic": "복리 인플레이션 계산기",
@@ -176,6 +178,7 @@
 	"home_link_author_lightning_address": "LightningAddress.com",
 	"home_link_author_arman_the_parman": "Arman The Parman",
 	"home_link_author_bitcoin_explorama": "Bitcoin Explorama",
+	"home_link_author_parachutes_btc": "parachutesBTC",
 	"home_link_author_mempool_space": "Mempool.space",
 	"home_card_label_self_custody_4": "최후의 백업",
 	"home_link_title_self_custody_4": "비트코인을 머릿속에 보관하는 방법"

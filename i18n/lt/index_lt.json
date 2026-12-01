@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-03",
+		"last-updated": "2026-11-30",
 		"locale": "lt"
 	},
 	"home_nav_learn": "Mokykitės",
@@ -91,6 +91,7 @@
 	"home_card_label_get_started_1": "Pagrindai pradedantiesiems",
 	"home_card_label_get_started_2": "Jūsų pirmoji piniginė",
 	"home_card_label_get_started_3": "Pirkite Bitcoin",
+	"home_card_label_get_started_4": "Nemokami kursai",
 	"home_link_title_inflation": "Bitcoin neturi infliacijos",
 	"home_link_title_bank_runs": "Bitcoin neturi banko bėgimų",
 	"home_link_title_gold": "Bitcoin prieš auksą: palyginimas",
@@ -148,6 +149,7 @@
 	"home_link_title_get_started_1": "Sužinokite Bitcoin pagrindus",
 	"home_link_title_get_started_2": "Įsigykite savo pirmą Bitcoin piniginę",
 	"home_link_title_get_started_3": "Kaip saugiai pirkti Bitcoin",
+	"home_link_title_get_started_4": "Mokykitės Bitcoin žingsnis po žingsnio – nuo pradedančiojo iki pažengusiojo",
 	"home_link_author_bitcoin_rocks": "bitcoin.rocks",
 	"home_link_author_youtube": "YouTube",
 	"home_link_author_cic": "Sudėtinės infliacijos skaičiuoklė",
@@ -176,6 +178,7 @@
 	"home_link_author_lightning_address": "LightningAddress.com",
 	"home_link_author_arman_the_parman": "Arman The Parman",
 	"home_link_author_bitcoin_explorama": "Bitcoin Explorama",
+	"home_link_author_parachutes_btc": "parachutesBTC",
 	"home_link_author_mempool_space": "Mempool.space",
 	"home_card_label_self_custody_4": "Paskutinė atsarginė priemonė",
 	"home_link_title_self_custody_4": "Kaip saugoti Bitcoin savo galvoje"

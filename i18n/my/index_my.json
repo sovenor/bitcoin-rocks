@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-03",
+		"last-updated": "2026-11-30",
 		"locale": "my"
 	},
 	"home_nav_learn": "လေ့လာပါ",
@@ -91,6 +91,7 @@
 	"home_card_label_get_started_1": "အခြေခံ မိတ်ဆက်",
 	"home_card_label_get_started_2": "သင့်ပထမဆုံး ပိုက်ဆံအိတ်",
 	"home_card_label_get_started_3": "Bitcoin ဝယ်ပါ",
+	"home_card_label_get_started_4": "အခမဲ့ သင်တန်းများ",
 	"home_link_title_inflation": "Bitcoin တွင် ငွေကြေးဖောင်းပွမှု မရှိပါ",
 	"home_link_title_bank_runs": "Bitcoin တွင် ဘဏ်ပြေးခြင်း မရှိပါ",
 	"home_link_title_gold": "Bitcoin နှင့် ရွှေ",
@@ -148,6 +149,7 @@
 	"home_link_title_get_started_1": "Bitcoin ၏ အခြေခံများ သိရှိပါ",
 	"home_link_title_get_started_2": "သင့်ပထမဆုံး Bitcoin ပိုက်ဆံအိတ် ရယူပါ",
 	"home_link_title_get_started_3": "Bitcoin ဘယ်လိုဝယ်မလဲ",
+	"home_link_title_get_started_4": "Bitcoin ကို အခြေခံမှ အဆင့်မြင့်အထိ အဆင့်ဆင့် လေ့လာပါ",
 	"home_link_author_bitcoin_rocks": "bitcoin.rocks",
 	"home_link_author_youtube": "YouTube",
 	"home_link_author_cic": "Compound Inflation Calculator",
@@ -176,6 +178,7 @@
 	"home_link_author_lightning_address": "LightningAddress.com",
 	"home_link_author_arman_the_parman": "Arman The Parman",
 	"home_link_author_bitcoin_explorama": "Bitcoin Explorama",
+	"home_link_author_parachutes_btc": "parachutesBTC",
 	"home_link_author_mempool_space": "Mempool.space",
 	"home_card_label_self_custody_4": "နောက်ဆုံး အားကိုးရာ backup",
 	"home_link_title_self_custody_4": "သင့် Bitcoin ကို ဦးနှောက်ထဲ မည်ကဲ့သို့ သိမ်းဆည်းမည်နည်း"

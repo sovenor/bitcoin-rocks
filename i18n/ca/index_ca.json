@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-03",
+		"last-updated": "2026-11-30",
 		"locale": "ca"
 	},
 	"home_nav_learn": "Aprèn",
@@ -91,6 +91,7 @@
 	"home_card_label_get_started_1": "Conceptes bàsics per començar",
 	"home_card_label_get_started_2": "La teva primera cartera",
 	"home_card_label_get_started_3": "Compra Bitcoin",
+	"home_card_label_get_started_4": "Cursos gratuïts",
 	"home_link_title_inflation": "Bitcoin no té inflació",
 	"home_link_title_bank_runs": "Bitcoin no té pànics bancaris",
 	"home_link_title_gold": "Bitcoin vs Or",
@@ -148,6 +149,7 @@
 	"home_link_title_get_started_1": "Aprèn els fonaments de Bitcoin",
 	"home_link_title_get_started_2": "Aconsegueix la teva primera Cartera Bitcoin",
 	"home_link_title_get_started_3": "Com Comprar Bitcoin",
+	"home_link_title_get_started_4": "Aprèn Bitcoin pas a pas, de principiant a avançat",
 	"home_link_author_bitcoin_rocks": "bitcoin.rocks",
 	"home_link_author_youtube": "YouTube",
 	"home_link_author_cic": "Calculadora d'Inflació Composta",
@@ -176,6 +178,7 @@
 	"home_link_author_lightning_address": "LightningAddress.com",
 	"home_link_author_arman_the_parman": "Arman The Parman",
 	"home_link_author_bitcoin_explorama": "Bitcoin Explorama",
+	"home_link_author_parachutes_btc": "parachutesBTC",
 	"home_link_author_mempool_space": "Mempool.space",
 	"home_card_label_self_custody_4": "Còpia de seguretat de darrer recurs",
 	"home_link_title_self_custody_4": "Com guardar Bitcoin al cervell"

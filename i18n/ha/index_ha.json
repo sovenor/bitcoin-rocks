@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-03",
+		"last-updated": "2026-11-30",
 		"locale": "ha"
 	},
 	"home_nav_learn": "Koyi",
@@ -91,6 +91,7 @@
 	"home_card_label_get_started_1": "Asasin ga masu farawa",
 	"home_card_label_get_started_2": "Walat ɗinka na farko",
 	"home_card_label_get_started_3": "Saye Bitcoin",
+	"home_card_label_get_started_4": "Darussa kyauta",
 	"home_link_title_inflation": "Bitcoin ba shi da Hauhawar Farashi",
 	"home_link_title_bank_runs": "Bitcoin ba shi da Guguwar Bankuna",
 	"home_link_title_gold": "Bitcoin da Zinari",
@@ -148,6 +149,7 @@
 	"home_link_title_get_started_1": "Koyi abubuwan farko na Bitcoin",
 	"home_link_title_get_started_2": "Sami wallet ɗin Bitcoin na farko",
 	"home_link_title_get_started_3": "Yadda Ake Siyan Bitcoin",
+	"home_link_title_get_started_4": "Koyi Bitcoin mataki-mataki, daga mai farawa zuwa matakin ci gaba",
 	"home_link_author_bitcoin_rocks": "bitcoin.rocks",
 	"home_link_author_youtube": "YouTube",
 	"home_link_author_cic": "Na'urar Lissafin Hauhawar Farashi ta Tara",
@@ -176,6 +178,7 @@
 	"home_link_author_lightning_address": "LightningAddress.com",
 	"home_link_author_arman_the_parman": "Arman The Parman",
 	"home_link_author_bitcoin_explorama": "Bitcoin Explorama",
+	"home_link_author_parachutes_btc": "parachutesBTC",
 	"home_link_author_mempool_space": "Mempool.space",
 	"home_card_label_self_custody_4": "Madadi na ƙarshe",
 	"home_link_title_self_custody_4": "Yadda ake ajiye Bitcoin a cikin kwakwalwarka"

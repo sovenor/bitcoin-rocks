@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-03",
+		"last-updated": "2026-11-30",
 		"locale": "ru"
 	},
 	"home_nav_learn": "Учиться",
@@ -91,6 +91,7 @@
 	"home_card_label_get_started_1": "Основы для начинающих",
 	"home_card_label_get_started_2": "Ваш первый кошелёк",
 	"home_card_label_get_started_3": "Купите Bitcoin",
+	"home_card_label_get_started_4": "Бесплатные курсы",
 	"home_link_title_inflation": "У Биткоина нет инфляции",
 	"home_link_title_bank_runs": "В Биткоине нет банковских паник",
 	"home_link_title_gold": "Биткоин против золота",
@@ -148,6 +149,7 @@
 	"home_link_title_get_started_1": "Изучите основы Биткоина",
 	"home_link_title_get_started_2": "Получите свой первый биткоин-кошелёк",
 	"home_link_title_get_started_3": "Как купить Биткоин",
+	"home_link_title_get_started_4": "Изучите Биткоин шаг за шагом — от новичка до продвинутого уровня",
 	"home_link_author_bitcoin_rocks": "bitcoin.rocks",
 	"home_link_author_youtube": "YouTube",
 	"home_link_author_cic": "Калькулятор сложной инфляции",
@@ -176,6 +178,7 @@
 	"home_link_author_lightning_address": "LightningAddress.com",
 	"home_link_author_arman_the_parman": "Arman The Parman",
 	"home_link_author_bitcoin_explorama": "Bitcoin Explorama",
+	"home_link_author_parachutes_btc": "parachutesBTC",
 	"home_link_author_mempool_space": "Mempool.space",
 	"home_card_label_self_custody_4": "Резервная копия на крайний случай",
 	"home_link_title_self_custody_4": "Как хранить Биткоин в своей голове"

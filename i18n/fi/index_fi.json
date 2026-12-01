@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-03",
+		"last-updated": "2026-11-30",
 		"locale": "fi"
 	},
 	"home_nav_learn": "Opi",
@@ -91,6 +91,7 @@
 	"home_card_label_get_started_1": "Aloittelijan perusteet",
 	"home_card_label_get_started_2": "Ensimmäinen lompakkosi",
 	"home_card_label_get_started_3": "Osta bitcoinia",
+	"home_card_label_get_started_4": "Ilmaiset kurssit",
 	"home_link_title_inflation": "Bitcoinissa ei ole inflaatiota",
 	"home_link_title_bank_runs": "Bitcoinissa ei ole talletuspakoja",
 	"home_link_title_gold": "Bitcoin vs kulta",
@@ -148,6 +149,7 @@
 	"home_link_title_get_started_1": "Opi Bitcoinin perusteet",
 	"home_link_title_get_started_2": "Hanki ensimmäinen Bitcoin-lompakkosi",
 	"home_link_title_get_started_3": "Miten ostaa Bitcoinia",
+	"home_link_title_get_started_4": "Opi Bitcoin askel askeleelta aloittelijasta edistyneeksi",
 	"home_link_author_bitcoin_rocks": "bitcoin.rocks",
 	"home_link_author_youtube": "YouTube",
 	"home_link_author_cic": "Korkoa korolle -inflaatiolaskuri",
@@ -176,6 +178,7 @@
 	"home_link_author_lightning_address": "LightningAddress.com",
 	"home_link_author_arman_the_parman": "Arman The Parman",
 	"home_link_author_bitcoin_explorama": "Bitcoin Explorama",
+	"home_link_author_parachutes_btc": "parachutesBTC",
 	"home_link_author_mempool_space": "Mempool.space",
 	"home_card_label_self_custody_4": "Viimeinen varmuuskopio",
 	"home_link_title_self_custody_4": "Miten säilyttää Bitcoin aivoissasi"

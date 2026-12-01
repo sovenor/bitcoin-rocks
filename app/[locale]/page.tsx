@@ -763,6 +763,13 @@ export default async function LocaleHome({
 						authorKey="home_link_author_bitcoin_explorama"
 					/>
 					<WhatsNextCard
+						external
+						href="https://parachutesbtc.com/learn/"
+						label={t("home_card_label_get_started_4")}
+						title={t("home_link_title_get_started_4")}
+						authorKey="home_link_author_parachutes_btc"
+					/>
+					<WhatsNextCard
 						href={`${l}/wallets`}
 						label={t("home_card_label_get_started_2")}
 						title={t("home_link_title_get_started_2")}

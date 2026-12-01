@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-03",
+		"last-updated": "2026-11-30",
 		"locale": "ga"
 	},
 	"home_nav_learn": "Foghlaim",
@@ -91,6 +91,7 @@
 	"home_card_label_get_started_1": "Bunúsacha do thosaitheoirí",
 	"home_card_label_get_started_2": "Do chéad sparán",
 	"home_card_label_get_started_3": "Ceannaigh Bitcoin",
+	"home_card_label_get_started_4": "Cúrsaí saor in aisce",
 	"home_link_title_inflation": "Níl Boilsciú ag Bitcoin",
 	"home_link_title_bank_runs": "Níl Rith ar Bhainc ag Bitcoin",
 	"home_link_title_gold": "Bitcoin vs Ór",
@@ -148,6 +149,7 @@
 	"home_link_title_get_started_1": "Foghlaim buneolas Bitcoin",
 	"home_link_title_get_started_2": "Faigh do chéad Sparán Bitcoin",
 	"home_link_title_get_started_3": "Conas Bitcoin a Cheannach",
+	"home_link_title_get_started_4": "Foghlaim Bitcoin céim ar chéim, ó thosaitheoir go hardleibhéal",
 	"home_link_author_bitcoin_rocks": "bitcoin.rocks",
 	"home_link_author_youtube": "YouTube",
 	"home_link_author_cic": "Áireamhán Boilscithe Iolraithe",
@@ -176,6 +178,7 @@
 	"home_link_author_lightning_address": "LightningAddress.com",
 	"home_link_author_arman_the_parman": "Arman The Parman",
 	"home_link_author_bitcoin_explorama": "Bitcoin Explorama",
+	"home_link_author_parachutes_btc": "parachutesBTC",
 	"home_link_author_mempool_space": "Mempool.space",
 	"home_card_label_self_custody_4": "Cúltaca mar rogha dheireanach",
 	"home_link_title_self_custody_4": "Conas Bitcoin a Stóráil i d'Inchinn"

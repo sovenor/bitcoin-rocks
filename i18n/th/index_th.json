@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-03",
+		"last-updated": "2026-11-30",
 		"locale": "th"
 	},
 	"home_nav_learn": "เรียนรู้",
@@ -91,6 +91,7 @@
 	"home_card_label_get_started_1": "พื้นฐานสำหรับมือใหม่",
 	"home_card_label_get_started_2": "กระเป๋าเงินใบแรกของคุณ",
 	"home_card_label_get_started_3": "ซื้อ Bitcoin",
+	"home_card_label_get_started_4": "คอร์สฟรี",
 	"home_link_title_inflation": "Bitcoin ไม่มีการเงินเฟ้อ",
 	"home_link_title_bank_runs": "Bitcoin ไม่มีการแห่ถอนเงินจากธนาคาร",
 	"home_link_title_gold": "Bitcoin กับทองคำ",
@@ -148,6 +149,7 @@
 	"home_link_title_get_started_1": "เรียนรู้พื้นฐานของ Bitcoin",
 	"home_link_title_get_started_2": "Get your first Bitcoin Wallet",
 	"home_link_title_get_started_3": "Start Saving in Bitcoin Today",
+	"home_link_title_get_started_4": "เรียนรู้ Bitcoin ทีละขั้น ตั้งแต่มือใหม่จนถึงขั้นสูง",
 	"home_link_author_bitcoin_rocks": "bitcoin.rocks",
 	"home_link_author_youtube": "YouTube",
 	"home_link_author_cic": "เครื่องคำนวณเงินเฟ้อแบบผสม",
@@ -176,6 +178,7 @@
 	"home_link_author_lightning_address": "LightningAddress.com",
 	"home_link_author_arman_the_parman": "Arman The Parman",
 	"home_link_author_bitcoin_explorama": "Bitcoin Explorama",
+	"home_link_author_parachutes_btc": "parachutesBTC",
 	"home_link_author_mempool_space": "Mempool.space",
 	"home_card_label_self_custody_4": "ข้อมูลสำรองสุดท้าย",
 	"home_link_title_self_custody_4": "วิธีเก็บ Bitcoin ไว้ในสมองของคุณ"

@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-03",
+		"last-updated": "2026-11-30",
 		"locale": "af"
 	},
 	"home_nav_learn": "Leer",
@@ -91,6 +91,7 @@
 	"home_card_label_get_started_1": "Beginnerbeginsels",
 	"home_card_label_get_started_2": "Jou eerste beursie",
 	"home_card_label_get_started_3": "Koop Bitcoin",
+	"home_card_label_get_started_4": "Gratis kursusse",
 	"home_link_title_inflation": "Bitcoin het nie inflasie nie",
 	"home_link_title_bank_runs": "Bitcoin het nie bankstormlope nie",
 	"home_link_title_gold": "Bitcoin vs Goud",
@@ -148,6 +149,7 @@
 	"home_link_title_get_started_1": "Leer die basiese beginsels van Bitcoin",
 	"home_link_title_get_started_2": "Kry jou eerste Bitcoin-beursie",
 	"home_link_title_get_started_3": "Hoe om Bitcoin te koop",
+	"home_link_title_get_started_4": "Leer Bitcoin stap vir stap, van beginner tot gevorderd",
 	"home_link_author_bitcoin_rocks": "bitcoin.rocks",
 	"home_link_author_youtube": "YouTube",
 	"home_link_author_cic": "Saamgestelde Inflasiesakrekenaar",
@@ -176,6 +178,7 @@
 	"home_link_author_lightning_address": "LightningAddress.com",
 	"home_link_author_arman_the_parman": "Arman The Parman",
 	"home_link_author_bitcoin_explorama": "Bitcoin Explorama",
+	"home_link_author_parachutes_btc": "parachutesBTC",
 	"home_link_author_mempool_space": "Mempool.space",
 	"home_card_label_self_custody_4": "Rugsteun van laaste uitweg",
 	"home_link_title_self_custody_4": "Hoe om Bitcoin in jou brein te berg"

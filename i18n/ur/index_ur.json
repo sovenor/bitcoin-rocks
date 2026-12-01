@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-03",
+		"last-updated": "2026-11-30",
 		"locale": "ur"
 	},
 	"home_nav_learn": "سیکھیں",
@@ -91,6 +91,7 @@
 	"home_card_label_get_started_1": "ابتدائی بنیادیں",
 	"home_card_label_get_started_2": "آپ کا پہلا والٹ",
 	"home_card_label_get_started_3": "Bitcoin خریدیں",
+	"home_card_label_get_started_4": "مفت کورسز",
 	"home_link_title_inflation": "Bitcoin میں مہنگائی نہیں ہوتی",
 	"home_link_title_bank_runs": "Bitcoin میں بینک کی دیوالیہ نہیں ہوتی",
 	"home_link_title_gold": "Bitcoin بنام سونا",
@@ -148,6 +149,7 @@
 	"home_link_title_get_started_1": "Bitcoin کی بنیادی باتیں سیکھیں",
 	"home_link_title_get_started_2": "اپنا پہلا Bitcoin والٹ حاصل کریں",
 	"home_link_title_get_started_3": "Bitcoin کیسے خریدیں",
+	"home_link_title_get_started_4": "Bitcoin کو مرحلہ وار سیکھیں، ابتدائی سے اعلیٰ سطح تک",
 	"home_link_author_bitcoin_rocks": "bitcoin.rocks",
 	"home_link_author_youtube": "YouTube",
 	"home_link_author_cic": "Compound Inflation Calculator",
@@ -176,6 +178,7 @@
 	"home_link_author_lightning_address": "LightningAddress.com",
 	"home_link_author_arman_the_parman": "Arman The Parman",
 	"home_link_author_bitcoin_explorama": "Bitcoin Explorama",
+	"home_link_author_parachutes_btc": "parachutesBTC",
 	"home_link_author_mempool_space": "Mempool.space",
 	"home_card_label_self_custody_4": "آخری حربے کا بیک اپ",
 	"home_link_title_self_custody_4": "اپنا Bitcoin اپنے دماغ میں کیسے محفوظ کریں"

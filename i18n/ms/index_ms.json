@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-03",
+		"last-updated": "2026-11-30",
 		"locale": "ms"
 	},
 	"home_nav_learn": "Pelajari",
@@ -91,6 +91,7 @@
 	"home_card_label_get_started_1": "Asas pemula",
 	"home_card_label_get_started_2": "Dompet pertama anda",
 	"home_card_label_get_started_3": "Beli Bitcoin",
+	"home_card_label_get_started_4": "Kursus percuma",
 	"home_link_title_inflation": "Bitcoin tidak mempunyai inflasi",
 	"home_link_title_bank_runs": "Bitcoin tidak mempunyai krisis bank",
 	"home_link_title_gold": "Bitcoin vs Emas",
@@ -148,6 +149,7 @@
 	"home_link_title_get_started_1": "Pelajari asas Bitcoin",
 	"home_link_title_get_started_2": "Dapatkan dompet Bitcoin pertama anda",
 	"home_link_title_get_started_3": "Cara membeli Bitcoin",
+	"home_link_title_get_started_4": "Pelajari Bitcoin langkah demi langkah, dari pemula hingga mahir",
 	"home_link_author_bitcoin_rocks": "bitcoin.rocks",
 	"home_link_author_youtube": "YouTube",
 	"home_link_author_cic": "Kalkulator Inflasi Kompaun",
@@ -176,6 +178,7 @@
 	"home_link_author_lightning_address": "LightningAddress.com",
 	"home_link_author_arman_the_parman": "Arman The Parman",
 	"home_link_author_bitcoin_explorama": "Bitcoin Explorama",
+	"home_link_author_parachutes_btc": "parachutesBTC",
 	"home_link_author_mempool_space": "Mempool.space",
 	"home_card_label_self_custody_4": "Sandaran pilihan terakhir",
 	"home_link_title_self_custody_4": "Cara menyimpan Bitcoin dalam otak anda"

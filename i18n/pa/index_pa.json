@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-03",
+		"last-updated": "2026-11-30",
 		"locale": "pa"
 	},
 	"home_nav_learn": "ਸਿੱਖੋ",
@@ -91,6 +91,7 @@
 	"home_card_label_get_started_1": "ਸ਼ੁਰੂਆਤੀ ਬੁਨਿਆਦੀ ਗੱਲਾਂ",
 	"home_card_label_get_started_2": "ਤੁਹਾਡਾ ਪਹਿਲਾ ਵਾਲਿਟ",
 	"home_card_label_get_started_3": "ਬਿਟਕੌਇਨ ਖ਼ਰੀਦੋ",
+	"home_card_label_get_started_4": "ਮੁਫ਼ਤ ਕੋਰਸ",
 	"home_link_title_inflation": "Bitcoin ਵਿੱਚ ਮਹਿੰਗਾਈ ਨਹੀਂ ਹੁੰਦੀ",
 	"home_link_title_bank_runs": "Bitcoin ਵਿੱਚ ਬੈਂਕ ਰਨ ਨਹੀਂ ਹੁੰਦੇ",
 	"home_link_title_gold": "Bitcoin vs ਸੋਨਾ",
@@ -148,6 +149,7 @@
 	"home_link_title_get_started_1": "Bitcoin ਦੀ ਮੂਲ ਬਾਤੇਂ ਸਿੱਖੋ",
 	"home_link_title_get_started_2": "ਆਪਣਾ ਪਹਿਲਾ Bitcoin ਵਾਲਿਟ ਲਓ",
 	"home_link_title_get_started_3": "Bitcoin ਕਿਵੇਂ ਖ਼ਰੀਦੋ",
+	"home_link_title_get_started_4": "Bitcoin ਨੂੰ ਕਦਮ-ਦਰ-ਕਦਮ ਸਿੱਖੋ, ਸ਼ੁਰੂਆਤ ਤੋਂ ਉੱਨਤ ਪੱਧਰ ਤੱਕ",
 	"home_link_author_bitcoin_rocks": "bitcoin.rocks",
 	"home_link_author_youtube": "YouTube",
 	"home_link_author_cic": "ਚੱਕਰਵਾਧੀ ਮਹਿੰਗਾਈ ਕੈਲਕੁਲੇਟਰ",
@@ -176,6 +178,7 @@
 	"home_link_author_lightning_address": "LightningAddress.com",
 	"home_link_author_arman_the_parman": "Arman The Parman",
 	"home_link_author_bitcoin_explorama": "Bitcoin Explorama",
+	"home_link_author_parachutes_btc": "parachutesBTC",
 	"home_link_author_mempool_space": "Mempool.space",
 	"home_card_label_self_custody_4": "ਆਖ਼ਰੀ ਉਪਾਅ ਦਾ ਬੈਕਅਪ",
 	"home_link_title_self_custody_4": "ਆਪਣੇ ਦਿਮਾਗ ਵਿੱਚ Bitcoin ਕਿਵੇਂ ਸਟੋਰ ਕਰੋ"

@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-03",
+		"last-updated": "2026-11-30",
 		"locale": "bn"
 	},
 	"home_nav_learn": "শিখুন",
@@ -91,6 +91,7 @@
 	"home_card_label_get_started_1": "শুরুর জন্য মৌলিক বিষয়",
 	"home_card_label_get_started_2": "আপনার প্রথম ওয়ালেট",
 	"home_card_label_get_started_3": "Bitcoin কিনুন",
+	"home_card_label_get_started_4": "বিনামূল্যে কোর্স",
 	"home_link_title_inflation": "Bitcoin-এ মুদ্রাস্ফীতি নেই",
 	"home_link_title_bank_runs": "Bitcoin-এ ব্যাংক রান নেই",
 	"home_link_title_gold": "Bitcoin বনাম স্বর্ণ",
@@ -148,6 +149,7 @@
 	"home_link_title_get_started_1": "Bitcoin-এর মূল বিষয়গুলো শিখুন",
 	"home_link_title_get_started_2": "আপনার প্রথম Bitcoin ওয়ালেট পান",
 	"home_link_title_get_started_3": "কিভাবে Bitcoin কিনবেন",
+	"home_link_title_get_started_4": "ধাপে ধাপে Bitcoin শিখুন, শুরু থেকে উন্নত স্তর পর্যন্ত",
 	"home_link_author_bitcoin_rocks": "bitcoin.rocks",
 	"home_link_author_youtube": "YouTube",
 	"home_link_author_cic": "চক্রবৃদ্ধি মুদ্রাস্ফীতি ক্যালকুলেটর",
@@ -176,6 +178,7 @@
 	"home_link_author_lightning_address": "LightningAddress.com",
 	"home_link_author_arman_the_parman": "Arman The Parman",
 	"home_link_author_bitcoin_explorama": "Bitcoin Explorama",
+	"home_link_author_parachutes_btc": "parachutesBTC",
 	"home_link_author_mempool_space": "Mempool.space",
 	"home_card_label_self_custody_4": "শেষ অবলম্বনের ব্যাকআপ",
 	"home_link_title_self_custody_4": "আপনার মস্তিষ্কে কীভাবে Bitcoin সংরক্ষণ করবেন"

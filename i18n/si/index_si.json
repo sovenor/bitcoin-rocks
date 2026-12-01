@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-03",
+		"last-updated": "2026-11-30",
 		"locale": "si"
 	},
 	"home_nav_learn": "ඉගෙන ගන්න",
@@ -91,6 +91,7 @@
 	"home_card_label_get_started_1": "ආරම්භ කිරීමට මූලධර්ම",
 	"home_card_label_get_started_2": "ඔබේ පළමු පසුම්බිය",
 	"home_card_label_get_started_3": "Bitcoin මිලදී ගන්න",
+	"home_card_label_get_started_4": "නොමිලේ පාඨමාලා",
 	"home_link_title_inflation": "Bitcoin හි මුදල් නිෂ්පාදනය නැත",
 	"home_link_title_bank_runs": "Bitcoin හි බැංකු ධාවන නැත",
 	"home_link_title_gold": "Bitcoin එදිරිව රත්තරන්",
@@ -148,6 +149,7 @@
 	"home_link_title_get_started_1": "Bitcoin මූලික කරුණු ඉගෙන ගන්න",
 	"home_link_title_get_started_2": "ඔබේ පළමු Bitcoin පසුම්බිය ලබාගන්න",
 	"home_link_title_get_started_3": "Bitcoin මිලදී ගන්නේ කෙසේද",
+	"home_link_title_get_started_4": "ආරම්භකයාගේ සිට උසස් මට්ටම දක්වා Bitcoin පියවරෙන් පියවර ඉගෙන ගන්න",
 	"home_link_author_bitcoin_rocks": "bitcoin.rocks",
 	"home_link_author_youtube": "YouTube",
 	"home_link_author_cic": "Compound Inflation Calculator",
@@ -176,6 +178,7 @@
 	"home_link_author_lightning_address": "LightningAddress.com",
 	"home_link_author_arman_the_parman": "Arman The Parman",
 	"home_link_author_bitcoin_explorama": "Bitcoin Explorama",
+	"home_link_author_parachutes_btc": "parachutesBTC",
 	"home_link_author_mempool_space": "Mempool.space",
 	"home_card_label_self_custody_4": "අවසාන පියවර ලෙස බැකප්",
 	"home_link_title_self_custody_4": "ඔබේ මොළයේ Bitcoin ගබඩා කරන්නේ කෙසේද"

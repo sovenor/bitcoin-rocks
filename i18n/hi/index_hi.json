@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-03",
+		"last-updated": "2026-11-30",
 		"locale": "hi"
 	},
 	"home_nav_learn": "सीखें",
@@ -91,6 +91,7 @@
 	"home_card_label_get_started_1": "शुरुआती बुनियादी बातें",
 	"home_card_label_get_started_2": "आपका पहला वॉलेट",
 	"home_card_label_get_started_3": "बिटकॉइन ख़रीदें",
+	"home_card_label_get_started_4": "मुफ़्त कोर्स",
 	"home_link_title_inflation": "Bitcoin में मुद्रास्फीति नहीं होती",
 	"home_link_title_bank_runs": "Bitcoin में बैंक रन नहीं होते",
 	"home_link_title_gold": "Bitcoin vs सोना",
@@ -148,6 +149,7 @@
 	"home_link_title_get_started_1": "Bitcoin की मूल बातें सीखें",
 	"home_link_title_get_started_2": "अपना पहला Bitcoin वॉलेट पाएं",
 	"home_link_title_get_started_3": "Bitcoin कैसे खरीदें",
+	"home_link_title_get_started_4": "Bitcoin को कदम-दर-कदम सीखें, शुरुआती से उन्नत स्तर तक",
 	"home_link_author_bitcoin_rocks": "bitcoin.rocks",
 	"home_link_author_youtube": "YouTube",
 	"home_link_author_cic": "चक्रवृद्धि मुद्रास्फीति कैलकुलेटर",
@@ -176,6 +178,7 @@
 	"home_link_author_lightning_address": "LightningAddress.com",
 	"home_link_author_arman_the_parman": "Arman The Parman",
 	"home_link_author_bitcoin_explorama": "Bitcoin Explorama",
+	"home_link_author_parachutes_btc": "parachutesBTC",
 	"home_link_author_mempool_space": "Mempool.space",
 	"home_card_label_self_custody_4": "अंतिम उपाय का बैकअप",
 	"home_link_title_self_custody_4": "Bitcoin को अपने दिमाग़ में कैसे स्टोर करें"

@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-03",
+		"last-updated": "2026-11-30",
 		"locale": "it"
 	},
 	"home_nav_learn": "Impara",
@@ -91,6 +91,7 @@
 	"home_card_label_get_started_1": "Le basi per principianti",
 	"home_card_label_get_started_2": "Il tuo primo wallet",
 	"home_card_label_get_started_3": "Compra Bitcoin",
+	"home_card_label_get_started_4": "Corsi gratuiti",
 	"home_link_title_inflation": "Bitcoin non ha inflazione",
 	"home_link_title_bank_runs": "Bitcoin non ha corse agli sportelli",
 	"home_link_title_gold": "Bitcoin vs Oro",
@@ -148,6 +149,7 @@
 	"home_link_title_get_started_1": "Impara le basi di Bitcoin",
 	"home_link_title_get_started_2": "Ottieni il tuo primo portafoglio Bitcoin",
 	"home_link_title_get_started_3": "Come comprare Bitcoin",
+	"home_link_title_get_started_4": "Impara Bitcoin passo dopo passo, da principiante ad avanzato",
 	"home_link_author_bitcoin_rocks": "bitcoin.rocks",
 	"home_link_author_youtube": "YouTube",
 	"home_link_author_cic": "Calcolatore di Inflazione Composta",
@@ -176,6 +178,7 @@
 	"home_link_author_lightning_address": "LightningAddress.com",
 	"home_link_author_arman_the_parman": "Arman The Parman",
 	"home_link_author_bitcoin_explorama": "Bitcoin Explorama",
+	"home_link_author_parachutes_btc": "parachutesBTC",
 	"home_link_author_mempool_space": "Mempool.space",
 	"home_card_label_self_custody_4": "Backup di ultima istanza",
 	"home_link_title_self_custody_4": "Come conservare Bitcoin nella tua mente"
