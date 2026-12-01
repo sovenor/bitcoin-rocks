@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "lt"
 	},
 	"buy_bitcoin_guide": "Kaip pirkti Bitcoin",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — vidutinės kainos investavimas į Bitcoin (DCA)",
 	"sources_river": "River — pirkite, kasykite ir laikykite tik Bitcoin",
 	"sources_coinatmradar": "Coin ATM Radar — pasaulinis Bitcoin bankomatų katalogas",
-	"sources_bisq": "Bisq — decentralizuota vienas-su-vienu Bitcoin birža"
+	"sources_bisq": "Bisq — decentralizuota vienas-su-vienu Bitcoin birža",
+	"buy_cost_tip_label": "Patarimas",
+	"buy_cost_tip": "Lygindami pasiūlymus žiūrėkite į bendrą kainą — kainą ir visus atskirus mokesčius — ir į tai, kiek Bitcoin iš tikrųjų gaunate, o ne tik į reklamuojamą kainą.",
+	"buy_cost_tip_link": "Peržiūrėkite išspręstą pavyzdį",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — Kaip palyginti Bitcoin pirkimo pasiūlymus"
 }

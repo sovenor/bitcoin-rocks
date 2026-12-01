@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "fil"
 	},
 	"buy_bitcoin_guide": "Paano bumili ng bitcoin",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — bitcoin-only na dollar-cost averaging (DCA)",
 	"sources_river": "River — bitcoin-only na pagbili, mining, at storage",
 	"sources_coinatmradar": "Coin ATM Radar — global na direktoryo ng bitcoin ATMs",
-	"sources_bisq": "Bisq — desentralisadong peer-to-peer bitcoin exchange"
+	"sources_bisq": "Bisq — desentralisadong peer-to-peer bitcoin exchange",
+	"buy_cost_tip_label": "Payo",
+	"buy_cost_tip": "Kapag naghahambing ng mga alok, tingnan ang kabuuang gastos — ang presyo kasama ang anumang hiwalay na bayarin — at kung gaano karaming Bitcoin ang talagang makukuha mo, hindi lang ang nakaanunsyong presyo.",
+	"buy_cost_tip_link": "Tingnan ang isang halimbawang kinuwenta",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — Paano paghambingin ang mga quote sa pagbili ng Bitcoin"
 }

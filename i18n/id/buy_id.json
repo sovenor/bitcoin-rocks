@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "id"
 	},
 	"buy_bitcoin_guide": "Cara membeli Bitcoin",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — Dollar-cost averaging khusus Bitcoin",
 	"sources_river": "River — Pembelian, penambangan, dan kustodi khusus Bitcoin",
 	"sources_coinatmradar": "Coin ATM Radar — Direktori ATM Bitcoin di seluruh dunia",
-	"sources_bisq": "Bisq — Bursa Bitcoin peer-to-peer terdesentralisasi"
+	"sources_bisq": "Bisq — Bursa Bitcoin peer-to-peer terdesentralisasi",
+	"buy_cost_tip_label": "Tips",
+	"buy_cost_tip": "Saat membandingkan penawaran, lihat total biayanya — harga ditambah biaya terpisah apa pun — dan berapa banyak Bitcoin yang benar-benar Anda dapatkan, bukan hanya harga yang diiklankan.",
+	"buy_cost_tip_link": "Lihat contoh perhitungan",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — Cara membandingkan penawaran harga pembelian Bitcoin"
 }

@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "ja"
 	},
 	"buy_bitcoin_guide": "ビットコインの買い方",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — ビットコイン専用ドルコスト平均法",
 	"sources_river": "River — ビットコイン専用の購入・マイニング・カストディ",
 	"sources_coinatmradar": "Coin ATM Radar — 世界のビットコイン ATM ディレクトリ",
-	"sources_bisq": "Bisq — 分散型ピアツーピア・ビットコイン取引所"
+	"sources_bisq": "Bisq — 分散型ピアツーピア・ビットコイン取引所",
+	"buy_cost_tip_label": "ヒント",
+	"buy_cost_tip": "購入先を比較するときは、表示価格だけでなく、総コスト（価格と別途かかる手数料の合計）と、実際に受け取れるビットコインの量を確認しましょう。",
+	"buy_cost_tip_link": "計算例を見る",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — ビットコイン購入見積もりの比較方法"
 }

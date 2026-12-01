@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "ha"
 	},
 	"buy_bitcoin_guide": "Yadda ake saye Bitcoin",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — saye akai-akai (DCA) Bitcoin-kawai",
 	"sources_river": "River — saye, hakar da riƙon Bitcoin-kawai",
 	"sources_coinatmradar": "Coin ATM Radar — jagorar duniya na ATM ɗin Bitcoin",
-	"sources_bisq": "Bisq — kasuwar Bitcoin tsakanin tsara-tsara mara tsakiya"
+	"sources_bisq": "Bisq — kasuwar Bitcoin tsakanin tsara-tsara mara tsakiya",
+	"buy_cost_tip_label": "Shawara",
+	"buy_cost_tip": "Lokacin da kake kwatanta tayi, duba jimillar kuɗi — farashin tare da kowane ƙarin kuɗi daban — da yawan Bitcoin da kake samu a zahiri, ba kawai farashin da aka tallata ba.",
+	"buy_cost_tip_link": "Duba misalin da aka warware",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — Yadda ake kwatanta farashin sayen Bitcoin"
 }

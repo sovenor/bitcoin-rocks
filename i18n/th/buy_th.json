@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "th"
 	},
 	"buy_bitcoin_guide": "วิธีซื้อ Bitcoin",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — กลยุทธ์ทยอยซื้อแบบ DCA สำหรับ Bitcoin โดยเฉพาะ",
 	"sources_river": "River — ซื้อ ขุด และเก็บรักษา Bitcoin โดยเฉพาะ",
 	"sources_coinatmradar": "Coin ATM Radar — สารบบตู้ ATM Bitcoin ทั่วโลก",
-	"sources_bisq": "Bisq — เอ็กซ์เชนจ์ Bitcoin แบบเพียร์ทูเพียร์ที่กระจายศูนย์"
+	"sources_bisq": "Bisq — เอ็กซ์เชนจ์ Bitcoin แบบเพียร์ทูเพียร์ที่กระจายศูนย์",
+	"buy_cost_tip_label": "เคล็ดลับ",
+	"buy_cost_tip": "เมื่อเปรียบเทียบข้อเสนอ ให้ดูต้นทุนรวม — ราคาบวกค่าธรรมเนียมแยกต่างหากทั้งหมด — และจำนวน Bitcoin ที่คุณได้รับจริง ไม่ใช่แค่ราคาที่โฆษณา",
+	"buy_cost_tip_link": "ดูตัวอย่างการคำนวณ",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — วิธีเปรียบเทียบใบเสนอราคาการซื้อ Bitcoin"
 }

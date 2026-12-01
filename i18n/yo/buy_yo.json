@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "yo"
 	},
 	"buy_bitcoin_guide": "Bí a ṣe ń ra Bitcoin",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — Ìpín-iye dọ́là Bitcoin-nìkan",
 	"sources_river": "River — Rírà, iwakùsà, àti ìpamọ́ Bitcoin-nìkan",
 	"sources_coinatmradar": "Coin ATM Radar — Atọ́nà ATM Bitcoin àgbáyé",
-	"sources_bisq": "Bisq — Ọjà Bitcoin ẹnikẹ́ni-sí-ẹnikẹ́ni aláìní-àárín"
+	"sources_bisq": "Bisq — Ọjà Bitcoin ẹnikẹ́ni-sí-ẹnikẹ́ni aláìní-àárín",
+	"buy_cost_tip_label": "Ìmọ̀ràn",
+	"buy_cost_tip": "Nígbà tí o bá ń ṣe àfiwé àwọn ìpèsè, wo iye owó lápapọ̀ — iye owó pẹ̀lú èyíkéyìí owó ìsanwó tó yàtọ̀ — àti iye Bitcoin tí o gbà ní tòótọ́, kì í ṣe iye owó tí wọ́n polówó nìkan.",
+	"buy_cost_tip_link": "Wo àpẹẹrẹ tí a ṣírò",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — Bí a ṣe ń ṣe àfiwé iye owó rírà Bitcoin"
 }

@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "he"
 	},
 	"buy_bitcoin_guide": "איך לקנות ביטקוין",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — ממוצע עלות דולרי רק ביטקוין (DCA)",
 	"sources_river": "River — קנה, כרה ושמור רק ביטקוין",
 	"sources_coinatmradar": "Coin ATM Radar — מדריך גלובלי של מכשירי כספומט ביטקוין",
-	"sources_bisq": "Bisq — בורסת ביטקוין מבוזרת עמית-לעמית"
+	"sources_bisq": "Bisq — בורסת ביטקוין מבוזרת עמית-לעמית",
+	"buy_cost_tip_label": "טיפ",
+	"buy_cost_tip": "כשאתם משווים הצעות, הסתכלו על העלות הכוללת — המחיר בתוספת עמלות נפרדות — ועל כמות הביטקוין שאתם מקבלים בפועל, ולא רק על המחיר המפורסם.",
+	"buy_cost_tip_link": "ראו דוגמה מחושבת",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — איך להשוות הצעות מחיר לקניית ביטקוין"
 }

@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "ko"
 	},
 	"buy_bitcoin_guide": "비트코인 구매 방법",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — 비트코인 전용 정액 분할 매수",
 	"sources_river": "River — 비트코인 전용 매수, 채굴 및 보관",
 	"sources_coinatmradar": "Coin ATM Radar — 전 세계 비트코인 ATM 디렉터리",
-	"sources_bisq": "Bisq — 분산형 P2P 비트코인 거래소"
+	"sources_bisq": "Bisq — 분산형 P2P 비트코인 거래소",
+	"buy_cost_tip_label": "팁",
+	"buy_cost_tip": "구매처를 비교할 때는 표시된 가격만 보지 말고, 총비용(가격과 별도 수수료의 합계)과 실제로 받게 되는 비트코인의 양을 확인하세요.",
+	"buy_cost_tip_link": "계산 예시 보기",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — 비트코인 구매 견적 비교 방법"
 }

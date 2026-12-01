@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "hi"
 	},
 	"buy_bitcoin_guide": "बिटकॉइन कैसे ख़रीदें",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — केवल बिटकॉइन डॉलर-कॉस्ट एवरेजिंग (DCA)",
 	"sources_river": "River — केवल बिटकॉइन ख़रीदें, माइन और रखें",
 	"sources_coinatmradar": "Coin ATM Radar — बिटकॉइन ATM की वैश्विक डायरेक्ट्री",
-	"sources_bisq": "Bisq — विकेंद्रीकृत पीयर-टू-पीयर बिटकॉइन एक्सचेंज"
+	"sources_bisq": "Bisq — विकेंद्रीकृत पीयर-टू-पीयर बिटकॉइन एक्सचेंज",
+	"buy_cost_tip_label": "सुझाव",
+	"buy_cost_tip": "ऑफ़र की तुलना करते समय केवल दिखाई गई कीमत नहीं, बल्कि कुल लागत — कीमत और कोई भी अलग शुल्क — और आपको वास्तव में कितना Bitcoin मिलता है, यह देखें।",
+	"buy_cost_tip_link": "एक हल किया हुआ उदाहरण देखें",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — Bitcoin खरीद के कोटेशन की तुलना कैसे करें"
 }

@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "my"
 	},
 	"buy_bitcoin_guide": "Bitcoin ဝယ်ယူနည်း",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — Bitcoin အထူးပြု dollar-cost averaging",
 	"sources_river": "River — Bitcoin အထူးပြု ဝယ်ယူမှု၊ တူးဖော်မှုနှင့် ထိန်းသိမ်းမှု",
 	"sources_coinatmradar": "Coin ATM Radar — ကမ္ဘာ့အနှံ့ Bitcoin ATM လိပ်စာစာရင်း",
-	"sources_bisq": "Bisq — ဗဟိုချုပ်ကိုင်မှုမရှိသော peer-to-peer Bitcoin အပြန်အလှန်ဖလှယ်ရေး"
+	"sources_bisq": "Bisq — ဗဟိုချုပ်ကိုင်မှုမရှိသော peer-to-peer Bitcoin အပြန်အလှန်ဖလှယ်ရေး",
+	"buy_cost_tip_label": "အကြံပြုချက်",
+	"buy_cost_tip": "ကမ်းလှမ်းချက်များကို နှိုင်းယှဉ်သည့်အခါ ကြော်ငြာထားသောစျေးနှုန်းကိုသာမက စုစုပေါင်းကုန်ကျစရိတ် — စျေးနှုန်းနှင့် သီးခြားကောက်ခံသည့်အခကြေးငွေများ — နှင့် သင်အမှန်တကယ်ရရှိမည့် Bitcoin ပမာဏကို ကြည့်ပါ။",
+	"buy_cost_tip_link": "တွက်ချက်ပြထားသော ဥပမာကို ကြည့်ပါ",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — Bitcoin ဝယ်ယူမှုစျေးနှုန်းများကို နှိုင်းယှဉ်နည်း"
 }

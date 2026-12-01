@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "ta"
 	},
 	"buy_bitcoin_guide": "Bitcoin-ஐ எவ்வாறு வாங்குவது",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — Bitcoin-மட்டும் டாலர்-விலை சராசரி",
 	"sources_river": "River — Bitcoin-மட்டும் வாங்குதல், சுரங்கம் மற்றும் காப்பு",
 	"sources_coinatmradar": "Coin ATM Radar — உலகளாவிய Bitcoin ATM அடைவு",
-	"sources_bisq": "Bisq — பரவலாக்கப்பட்ட சக-க்கு-சக Bitcoin பரிமாற்றம்"
+	"sources_bisq": "Bisq — பரவலாக்கப்பட்ட சக-க்கு-சக Bitcoin பரிமாற்றம்",
+	"buy_cost_tip_label": "உதவிக்குறிப்பு",
+	"buy_cost_tip": "சலுகைகளை ஒப்பிடும்போது, விளம்பர விலையை மட்டுமல்ல, மொத்த செலவையும் — விலையும் தனியான கட்டணங்களும் — நீங்கள் உண்மையில் பெறும் பிட்காயின் அளவையும் பாருங்கள்.",
+	"buy_cost_tip_link": "கணக்கிடப்பட்ட உதாரணத்தைப் பாருங்கள்",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — பிட்காயின் வாங்கும் விலை மேற்கோள்களை ஒப்பிடுவது எப்படி"
 }

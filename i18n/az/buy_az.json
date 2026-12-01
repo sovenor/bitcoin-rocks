@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "az"
 	},
 	"buy_bitcoin_guide": "Bitcoin necə alınır",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — yalnız Bitcoin üçün dollarla orta qiymət",
 	"sources_river": "River — yalnız Bitcoin üçün alma, madənçilik və saxlama",
 	"sources_coinatmradar": "Coin ATM Radar — Bitcoin bankomatları üçün qlobal kataloq",
-	"sources_bisq": "Bisq — mərkəzləşdirilməmiş peer-to-peer Bitcoin birjası"
+	"sources_bisq": "Bisq — mərkəzləşdirilməmiş peer-to-peer Bitcoin birjası",
+	"buy_cost_tip_label": "Məsləhət",
+	"buy_cost_tip": "Təklifləri müqayisə edərkən yalnız elan olunan qiymətə deyil, ümumi xərcə — qiymət üstəgəl istənilən ayrıca haqlar — və əslində nə qədər Bitcoin aldığınıza baxın.",
+	"buy_cost_tip_link": "İşlənmiş nümunəyə baxın",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — Bitcoin alış təkliflərini necə müqayisə etmək olar"
 }

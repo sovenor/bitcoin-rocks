@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-04-26",
+		"last-updated": "2026-11-30",
 		"locale": "it"
 	},
 	"buy_bitcoin_guide": "Come comprare Bitcoin",
@@ -131,5 +131,9 @@
 	"sources_swan": "Swan Bitcoin — Dollar-cost averaging solo Bitcoin",
 	"sources_river": "River — Acquisto, mining e custodia solo Bitcoin",
 	"sources_coinatmradar": "Coin ATM Radar — Directory globale di ATM Bitcoin",
-	"sources_bisq": "Bisq — Exchange Bitcoin peer-to-peer decentralizzato"
+	"sources_bisq": "Bisq — Exchange Bitcoin peer-to-peer decentralizzato",
+	"buy_cost_tip_label": "Consiglio",
+	"buy_cost_tip": "Quando confronti le offerte, guarda il costo totale — il prezzo più eventuali commissioni separate — e quanti Bitcoin ricevi davvero, non solo il prezzo pubblicizzato.",
+	"buy_cost_tip_link": "Vedi un esempio pratico",
+	"sources_fiat2bitcoin_quote_comparison": "Fiat2Bitcoin — Come confrontare i preventivi di acquisto di Bitcoin"
 }
