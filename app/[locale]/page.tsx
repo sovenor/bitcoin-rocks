@@ -337,7 +337,7 @@ export default async function LocaleHome({
 				>
 					<WhatsNextCard
 						external
-						href="https://anitaposch.com/bitcoin-enforces-human-rights"
+						href="https://anita.onl/bitcoin-enforces-human-rights"
 						label={t("home_card_label_human_rights_1")}
 						title={t("home_link_title_human_rights_1")}
 						authorKey="home_link_author_anita_posch"
@@ -548,7 +548,7 @@ export default async function LocaleHome({
 					/>
 					<WhatsNextCard
 						external
-						href="https://saifedean.com/fiatfood/"
+						href="https://thesaifhouse.com/pages/the-fiat-standard-chapter-9"
 						label={t("home_card_label_food_2")}
 						title={t("home_link_title_food_2")}
 						authorKey="home_link_author_saifedean_ammous"
@@ -694,7 +694,7 @@ export default async function LocaleHome({
 					/>
 					<WhatsNextCard
 						external
-						href="https://www.swanbitcoin.com/a-look-at-the-lightning-network/"
+						href="https://www.swanbitcoin.com/analysis/a-look-at-the-lightning-network/"
 						label={t("home_card_label_payments_2")}
 						title={t("home_link_title_payments_2")}
 						authorKey="home_link_author_lyn_alden"
