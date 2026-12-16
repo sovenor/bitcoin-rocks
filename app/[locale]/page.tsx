@@ -6,7 +6,7 @@ import { HomeCarousel } from "@/components/HomeCarousel";
 import { HomePill } from "@/components/HomePill";
 import { JsonLd } from "@/components/JsonLd";
 import { WhatsNextCard } from "@/components/WhatsNextCard";
-import { type Locale } from "@/lib/i18n/config";
+import { locales, type Locale } from "@/lib/i18n/config";
 import { buildArticleSchema } from "@/lib/schema/article";
 import { buildAlternates } from "@/lib/schema/hreflang";
 import { buildWebSiteSchema } from "@/lib/schema/website";
@@ -116,7 +116,9 @@ export async function generateMetadata({
 	// shorter "bitcoin.rocks — Bitcoin is better money" so it isn't truncated.
 	const title = t("home_h1");
 	const documentTitle = `bitcoin.rocks — ${t("home_card_label_inflation")}`;
-	const description = t("home_intro");
+	// Number of site languages, formatted in the page's own numerals.
+	const count = new Intl.NumberFormat(locale).format(locales.length);
+	const description = t("home_meta_description", { count });
 
 	return {
 		title: { absolute: documentTitle },
@@ -215,7 +217,9 @@ export default async function LocaleHome({
 		slug: "",
 		locale,
 		headline,
-		description: intro,
+		description: t("home_meta_description", {
+			count: new Intl.NumberFormat(locale).format(locales.length),
+		}),
 		schemaType: "WebPage",
 	});
 	const websiteSchema = buildWebSiteSchema();
