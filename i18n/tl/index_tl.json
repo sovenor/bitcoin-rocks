@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-11-30",
+		"last-updated": "2026-12-16",
 		"locale": "tl"
 	},
 	"home_nav_learn": "Matuto",
@@ -63,7 +63,6 @@
 	"home_card_label_energy_6": "Mga insentibo para sa renewable",
 	"home_card_label_environment_1": "Pagbabawas ng methane",
 	"home_card_label_environment_2": "Iniligtas ang isang national park",
-	"home_card_label_environment_3": "Pinaka-greenest na industriya",
 	"home_card_label_environment_4": "Binabawasan ang flared gas",
 	"home_card_label_food_1": "Mga presyo ng pagkain",
 	"home_card_label_food_2": "Mga sakahan at lupa",
@@ -121,7 +120,6 @@
 	"home_link_title_energy_6": "Paano Hinihikayat ng Bitcoin ang Renewable Energy",
 	"home_link_title_environment_1": "Paano binabawasan ng bitcoin mining ang global methane emissions",
 	"home_link_title_environment_2": "Paano nailigtas ng bitcoin mining ang isang National Park",
-	"home_link_title_environment_3": "Ang Bitcoin ang pinaka-green na industriya sa buong mundo!",
 	"home_link_title_environment_4": "Pinipigilan ng bitcoin mining ang natural gas na flare mula sa pagkontamina sa atmospera",
 	"home_link_title_food_1": "Paano Nakakaapekto ang Inflation sa Presyo ng Pagkain",
 	"home_link_title_food_2": "Paano Masama ang Fiat Money para sa Pagkain, Bukirin, at Lupa",
@@ -164,7 +162,6 @@
 	"home_link_author_coindesk": "CoinDesk",
 	"home_link_author_daniel_batten": "Daniel Batten",
 	"home_link_author_mit_technology_review": "MIT Technology Review",
-	"home_link_author_bitcoin_is_green": "BitcoinIs.Green",
 	"home_link_author_texas_am_university": "Texas A&M University",
 	"home_link_author_saifedean_ammous": "Saifedean Ammous",
 	"home_link_author_bitcoin_magazine": "Bitcoin Magazine",

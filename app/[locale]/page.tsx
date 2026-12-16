@@ -523,13 +523,6 @@ export default async function LocaleHome({
 					/>
 					<WhatsNextCard
 						external
-						href="https://bitcoinis.green/"
-						label={t("home_card_label_environment_3")}
-						title={t("home_link_title_environment_3")}
-						authorKey="home_link_author_bitcoin_is_green"
-					/>
-					<WhatsNextCard
-						external
 						href="https://engineering.tamu.edu/news/2022/03/etid-how-two-former-students-started-mining-bitcoin-fueled-by-flared-natural-gas.html"
 						label={t("home_card_label_environment_4")}
 						title={t("home_link_title_environment_4")}

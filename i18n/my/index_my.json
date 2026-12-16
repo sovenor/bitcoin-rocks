@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-11-30",
+		"last-updated": "2026-12-16",
 		"locale": "my"
 	},
 	"home_nav_learn": "လေ့လာပါ",
@@ -63,7 +63,6 @@
 	"home_card_label_energy_6": "ပြန်ပြည့်မြဲ မက်လုံး",
 	"home_card_label_environment_1": "မီသိန်း လျှော့ချခြင်း",
 	"home_card_label_environment_2": "အမျိုးသားဥယျာဉ်များ ကယ်တင်ခြင်း",
-	"home_card_label_environment_3": "အစိမ်းရောင်ဆုံး စက်မှု",
 	"home_card_label_environment_4": "အလောင်းမီး လျှော့ချခြင်း",
 	"home_card_label_food_1": "အစားအသောက် ဈေးနှုန်း",
 	"home_card_label_food_2": "လယ်ယာ နှင့် မြေ",
@@ -121,7 +120,6 @@
 	"home_link_title_energy_6": "Bitcoin ဘယ်လို ပြန်လည်ပြည့်ဖြိုးနိုင်စွမ်းအင်ကို လှုံ့ဆော်သလဲ",
 	"home_link_title_environment_1": "Bitcoin mining ဘယ်လို ကမ္ဘာ့မီသိန်းထုတ်လွှတ်မှု လျှော့ချနေသလဲ",
 	"home_link_title_environment_2": "Bitcoin mining ဘယ်လို အမျိုးသားဥယျာဉ်တစ်ခု ကယ်တင်ခဲ့သလဲ",
-	"home_link_title_environment_3": "Bitcoin သည် ကမ္ဘာ့အစိမ်းရောင်ဆုံး လုပ်ငန်းဖြစ်ပါသည်!",
 	"home_link_title_environment_4": "Bitcoin mining သည် ရေနံသဘာဝဓာတ်ငွေ့ မီးရှို့ခြင်းကို လေထုထဲ မညစ်ညမ်းစေရန် ကာကွယ်နေပါသည်",
 	"home_link_title_food_1": "ငွေကြေးဖောင်းပွမှု အစားအစာဈေးနှုန်းကို ဘယ်လို သက်ရောက်သလဲ",
 	"home_link_title_food_2": "ဖီယက်ငွေကြေး အစားအစာ၊ လယ်ယာနှင့် မြေဆီလွှာအတွက် ဘယ်လို ဆိုးသလဲ",
@@ -164,7 +162,6 @@
 	"home_link_author_coindesk": "CoinDesk",
 	"home_link_author_daniel_batten": "Daniel Batten",
 	"home_link_author_mit_technology_review": "MIT Technology Review",
-	"home_link_author_bitcoin_is_green": "BitcoinIs.Green",
 	"home_link_author_texas_am_university": "Texas A&M University",
 	"home_link_author_saifedean_ammous": "Saifedean Ammous",
 	"home_link_author_bitcoin_magazine": "Bitcoin Magazine",

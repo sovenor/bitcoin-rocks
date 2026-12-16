@@ -180,7 +180,6 @@ Bitcoin uses a significant amount of energy, and this is a great thing for many 
 - Bitcoin helps stabilize energy grids with bitcoin mining.
 - Bitcoin reduces emissions from oil drilling.
 - Bitcoin uses less energy than Americans use for Christmas Lights each year.
-- Bitcoin is the greenest industry on Earth!
 
 **Sources**: Federal Reserve Economic Data (FRED), Bureau of Labor Statistics CPI, mempool.space, Bitcoin source code, Bitcoin whitepaper.
 
