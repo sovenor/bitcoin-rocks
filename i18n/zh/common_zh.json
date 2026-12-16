@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "zh"
 	},
 	"common_footer_follow_first_half": "在任何Nostr客户端中搜索",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "美国劳工统计局 —— 消费者价格指数（CPI）",
 	"common_language_switcher_add_language": "添加语言",
 	"common_site_tagline": "面向所有人的比特币教育。",
-	"common_sticker_files_print_these": "一键打印这些"
+	"common_sticker_files_print_these": "一键打印这些",
+	"common_footer_link_inflation": "通货膨胀",
+	"common_footer_link_bank_runs": "银行挤兑",
+	"common_footer_link_wallets": "钱包指南",
+	"common_footer_link_buy": "如何购买",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "运行节点",
+	"common_footer_link_stickers": "贴纸",
+	"common_footer_link_flyers": "传单",
+	"common_footer_link_business": "面向企业的比特币"
 }

@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "ar"
 	},
 	"common_footer_follow_first_half": "تابعنا على Nostr بالبحث عن",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "مكتب إحصاءات العمل الأمريكي — مؤشر أسعار المستهلك (CPI)",
 	"common_language_switcher_add_language": "إضافة لغة",
 	"common_site_tagline": "تعليم البيتكوين للجميع.",
-	"common_sticker_files_print_these": "اطبع هذه بنقرة واحدة"
+	"common_sticker_files_print_these": "اطبع هذه بنقرة واحدة",
+	"common_footer_link_inflation": "التضخم",
+	"common_footer_link_bank_runs": "التهافت المصرفي",
+	"common_footer_link_wallets": "دليل المحافظ",
+	"common_footer_link_buy": "كيف تشتري",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "شغّل عقدة",
+	"common_footer_link_stickers": "الملصقات",
+	"common_footer_link_flyers": "المنشورات",
+	"common_footer_link_business": "البيتكوين للأعمال"
 }

@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "vi"
 	},
 	"common_footer_follow_first_half": "Theo dõi chúng tôi trên Nostr bằng cách tìm kiếm",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "Cục Thống kê Lao động Hoa Kỳ — Chỉ số Giá Tiêu dùng (CPI)",
 	"common_language_switcher_add_language": "Thêm ngôn ngữ",
 	"common_site_tagline": "Giáo dục Bitcoin cho mọi người.",
-	"common_sticker_files_print_these": "IN NGAY CHỈ VỚI 1 NHẤP CHUỘT"
+	"common_sticker_files_print_these": "IN NGAY CHỈ VỚI 1 NHẤP CHUỘT",
+	"common_footer_link_inflation": "Lạm phát",
+	"common_footer_link_bank_runs": "Rút tiền ồ ạt",
+	"common_footer_link_wallets": "Hướng dẫn ví",
+	"common_footer_link_buy": "Cách mua",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "Chạy một node",
+	"common_footer_link_stickers": "Nhãn dán",
+	"common_footer_link_flyers": "Tờ rơi",
+	"common_footer_link_business": "Bitcoin cho doanh nghiệp"
 }

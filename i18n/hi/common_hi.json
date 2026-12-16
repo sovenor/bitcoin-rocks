@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "hi"
 	},
 	"common_footer_follow_first_half": "किसी भी Nostr क्लाइंट में खोजकर",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "U.S. Bureau of Labor Statistics — उपभोक्ता मूल्य सूचकांक (CPI)",
 	"common_language_switcher_add_language": "भाषा जोड़ें",
 	"common_site_tagline": "सबके लिए बिटकॉइन शिक्षा।",
-	"common_sticker_files_print_these": "इन्हें एक क्लिक में प्रिंट करें"
+	"common_sticker_files_print_these": "इन्हें एक क्लिक में प्रिंट करें",
+	"common_footer_link_inflation": "महंगाई",
+	"common_footer_link_bank_runs": "बैंक रन",
+	"common_footer_link_wallets": "वॉलेट गाइड",
+	"common_footer_link_buy": "कैसे खरीदें",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "नोड चलाएँ",
+	"common_footer_link_stickers": "स्टिकर",
+	"common_footer_link_flyers": "पर्चे",
+	"common_footer_link_business": "व्यवसायों के लिए बिटकॉइन"
 }

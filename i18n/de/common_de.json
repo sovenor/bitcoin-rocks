@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "de"
 	},
 	"common_footer_follow_first_half": "Folge uns auf Nostr, indem du nach",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "U.S. Bureau of Labor Statistics — Verbraucherpreisindex (CPI)",
 	"common_language_switcher_add_language": "Sprache hinzufügen",
 	"common_site_tagline": "Bitcoin-Bildung für alle.",
-	"common_sticker_files_print_these": "AUF 1 KLICK AUSDRUCKEN"
+	"common_sticker_files_print_these": "AUF 1 KLICK AUSDRUCKEN",
+	"common_footer_link_inflation": "Inflation",
+	"common_footer_link_bank_runs": "Bank Runs",
+	"common_footer_link_wallets": "Wallet-Leitfaden",
+	"common_footer_link_buy": "So kaufst du",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "Node betreiben",
+	"common_footer_link_stickers": "Sticker",
+	"common_footer_link_flyers": "Flyer",
+	"common_footer_link_business": "Bitcoin für Unternehmen"
 }

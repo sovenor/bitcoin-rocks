@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "ro"
 	},
 	"common_footer_follow_first_half": "Urmărește-ne pe Nostr căutând",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "U.S. Bureau of Labor Statistics — Consumer Price Index (CPI)",
 	"common_language_switcher_add_language": "Adaugă limbă",
 	"common_site_tagline": "Educație Bitcoin pentru toți.",
-	"common_sticker_files_print_these": "TIPĂREȘTE-LE CU 1 CLIC"
+	"common_sticker_files_print_these": "TIPĂREȘTE-LE CU 1 CLIC",
+	"common_footer_link_inflation": "Inflație",
+	"common_footer_link_bank_runs": "Panici bancare",
+	"common_footer_link_wallets": "Ghid de portofele",
+	"common_footer_link_buy": "Cum să cumperi",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "Rulează un nod",
+	"common_footer_link_stickers": "Autocolante",
+	"common_footer_link_flyers": "Fluturași",
+	"common_footer_link_business": "Bitcoin pentru afaceri"
 }

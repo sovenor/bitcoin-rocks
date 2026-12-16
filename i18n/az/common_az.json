@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "az"
 	},
 	"common_footer_follow_first_half": "Hər hansı Nostr müştərisində axtararaq bizi izləyin",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "ABŞ Əmək Statistikası Bürosu — İstehlak Qiymətləri İndeksi (CPI)",
 	"common_language_switcher_add_language": "Dil əlavə et",
 	"common_site_tagline": "Hər kəs üçün Bitcoin təhsili.",
-	"common_sticker_files_print_these": "Bunları bir kliklə çap edin"
+	"common_sticker_files_print_these": "Bunları bir kliklə çap edin",
+	"common_footer_link_inflation": "İnflyasiya",
+	"common_footer_link_bank_runs": "Bank axınları",
+	"common_footer_link_wallets": "Cüzdan bələdçisi",
+	"common_footer_link_buy": "Necə almalı",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "Node işlədin",
+	"common_footer_link_stickers": "Stikerlər",
+	"common_footer_link_flyers": "Flayerlər",
+	"common_footer_link_business": "Biznes üçün bitkoin"
 }

@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "am"
 	},
 	"common_footer_follow_first_half": "በNostr ክላይንት ላይ",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "U.S. Bureau of Labor Statistics — Consumer Price Index (CPI)",
 	"common_language_switcher_add_language": "ቋንቋ ይጨምሩ",
 	"common_site_tagline": "የቢትኮይን ትምህርት ለሁሉም።",
-	"common_sticker_files_print_these": "እነዚህን በ1 ጠቅታ ያትሙ"
+	"common_sticker_files_print_these": "እነዚህን በ1 ጠቅታ ያትሙ",
+	"common_footer_link_inflation": "የዋጋ ግሽበት",
+	"common_footer_link_bank_runs": "የባንክ ሩጫዎች",
+	"common_footer_link_wallets": "የዋሌት መመሪያ",
+	"common_footer_link_buy": "እንዴት እንደሚገዛ",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "ኖድ ያሂዱ",
+	"common_footer_link_stickers": "ተለጣፊዎች",
+	"common_footer_link_flyers": "በራሪ ወረቀቶች",
+	"common_footer_link_business": "ቢትኮይን ለንግድ"
 }

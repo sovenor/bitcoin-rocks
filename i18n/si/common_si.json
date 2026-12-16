@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "si"
 	},
 	"common_footer_follow_first_half": "ඕනෑම Nostr client එකක සෙවීමෙන් Nostr හි අපව අනුගමනය කරන්න",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "එක්සත් ජනපද කම්කරු සංඛ්‍යාලේඛන කාර්යාංශය — පාරිභෝගික මිල දර්ශකය (CPI)",
 	"common_language_switcher_add_language": "භාෂාවක් එක් කරන්න",
 	"common_site_tagline": "සැමට Bitcoin අධ්‍යාපනය.",
-	"common_sticker_files_print_these": "එක් ක්ලික් කිරීමකින් මේවා මුද්‍රණය කරන්න"
+	"common_sticker_files_print_these": "එක් ක්ලික් කිරීමකින් මේවා මුද්‍රණය කරන්න",
+	"common_footer_link_inflation": "උද්ධමනය",
+	"common_footer_link_bank_runs": "බැංකු ධාවන",
+	"common_footer_link_wallets": "පසුම්බි මාර්ගෝපදේශය",
+	"common_footer_link_buy": "මිලදී ගන්නේ කෙසේද",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "නෝඩයක් ධාවනය කරන්න",
+	"common_footer_link_stickers": "ස්ටිකර්",
+	"common_footer_link_flyers": "අත් පත්‍රිකා",
+	"common_footer_link_business": "ව්‍යාපාර සඳහා බිට්කොයින්"
 }

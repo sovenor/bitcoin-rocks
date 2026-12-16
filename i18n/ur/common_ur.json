@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "ur"
 	},
 	"common_footer_follow_first_half": "Nostr پر ہمیں فالو کریں کسی بھی Nostr کلائنٹ میں تلاش کر کے",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "امریکی محکمہ شماریاتِ محنت — کنزیومر پرائس انڈیکس (CPI)",
 	"common_language_switcher_add_language": "زبان شامل کریں",
 	"common_site_tagline": "ہر کسی کے لیے Bitcoin کی تعلیم۔",
-	"common_sticker_files_print_these": "PRINT THESE IN 1 CLICK"
+	"common_sticker_files_print_these": "PRINT THESE IN 1 CLICK",
+	"common_footer_link_inflation": "مہنگائی",
+	"common_footer_link_bank_runs": "بینک رن",
+	"common_footer_link_wallets": "والیٹ گائیڈ",
+	"common_footer_link_buy": "کیسے خریدیں",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "نوڈ چلائیں",
+	"common_footer_link_stickers": "اسٹیکرز",
+	"common_footer_link_flyers": "پرچے",
+	"common_footer_link_business": "کاروبار کے لیے بٹ کوائن"
 }

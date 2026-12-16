@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "lt"
 	},
 	"common_footer_follow_first_half": "Sekite mus Nostr ieškodami",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "JAV Darbo statistikos biuras — vartotojų kainų indeksas (CPI)",
 	"common_language_switcher_add_language": "Pridėti kalbą",
 	"common_site_tagline": "Bitcoin švietimas visiems.",
-	"common_sticker_files_print_these": "Atspausdinkite šiuos vienu paspaudimu"
+	"common_sticker_files_print_these": "Atspausdinkite šiuos vienu paspaudimu",
+	"common_footer_link_inflation": "Infliacija",
+	"common_footer_link_bank_runs": "Bankų panikos",
+	"common_footer_link_wallets": "Piniginių gidas",
+	"common_footer_link_buy": "Kaip įsigyti",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "Paleiskite mazgą",
+	"common_footer_link_stickers": "Lipdukai",
+	"common_footer_link_flyers": "Skrajutės",
+	"common_footer_link_business": "Bitcoin verslui"
 }

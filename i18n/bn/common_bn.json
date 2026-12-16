@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "bn"
 	},
 	"common_footer_follow_first_half": "যেকোনো Nostr ক্লায়েন্টে খুঁজে আমাদের Nostr-এ অনুসরণ করুন",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "মার্কিন শ্রম পরিসংখ্যান ব্যুরো — ভোক্তা মূল্য সূচক (CPI)",
 	"common_language_switcher_add_language": "একটি ভাষা যোগ করুন",
 	"common_site_tagline": "সবার জন্য Bitcoin শিক্ষা।",
-	"common_sticker_files_print_these": "এক ক্লিকে এগুলি প্রিন্ট করুন"
+	"common_sticker_files_print_these": "এক ক্লিকে এগুলি প্রিন্ট করুন",
+	"common_footer_link_inflation": "মুদ্রাস্ফীতি",
+	"common_footer_link_bank_runs": "ব্যাংক রান",
+	"common_footer_link_wallets": "ওয়ালেট গাইড",
+	"common_footer_link_buy": "কীভাবে কিনবেন",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "নোড চালান",
+	"common_footer_link_stickers": "স্টিকার",
+	"common_footer_link_flyers": "লিফলেট",
+	"common_footer_link_business": "ব্যবসার জন্য বিটকয়েন"
 }

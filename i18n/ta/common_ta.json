@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "ta"
 	},
 	"common_footer_follow_first_half": "எந்த Nostr கிளையண்டிலும் தேடுவதன் மூலம் எங்களை Nostr இல் பின்தொடரவும்",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "அமெரிக்க தொழிலாளர் புள்ளியியல் பணியகம் — நுகர்வோர் விலைக் குறியீடு (CPI)",
 	"common_language_switcher_add_language": "மொழியைச் சேர்",
 	"common_site_tagline": "அனைவருக்கும் Bitcoin கல்வி.",
-	"common_sticker_files_print_these": "இவற்றை 1 கிளிக்கில் அச்சிடுங்கள்"
+	"common_sticker_files_print_these": "இவற்றை 1 கிளிக்கில் அச்சிடுங்கள்",
+	"common_footer_link_inflation": "பணவீக்கம்",
+	"common_footer_link_bank_runs": "வங்கி ஓட்டங்கள்",
+	"common_footer_link_wallets": "வாலட் வழிகாட்டி",
+	"common_footer_link_buy": "எப்படி வாங்குவது",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "நோடை இயக்குங்கள்",
+	"common_footer_link_stickers": "ஸ்டிக்கர்கள்",
+	"common_footer_link_flyers": "துண்டுப்பிரசுரங்கள்",
+	"common_footer_link_business": "வணிகங்களுக்கான பிட்காயின்"
 }

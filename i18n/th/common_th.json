@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "th"
 	},
 	"common_footer_follow_first_half": "ติดตามเราบน Nostr โดยค้นหา",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "สำนักงานสถิติแรงงานสหรัฐ — ดัชนีราคาผู้บริโภค (CPI)",
 	"common_language_switcher_add_language": "เพิ่มภาษา",
 	"common_site_tagline": "การศึกษา Bitcoin สำหรับทุกคน",
-	"common_sticker_files_print_these": "พิมพ์ในคลิกเดียว"
+	"common_sticker_files_print_these": "พิมพ์ในคลิกเดียว",
+	"common_footer_link_inflation": "เงินเฟ้อ",
+	"common_footer_link_bank_runs": "การแห่ถอนเงิน",
+	"common_footer_link_wallets": "คู่มือกระเป๋าเงิน",
+	"common_footer_link_buy": "วิธีซื้อ",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "รันโหนด",
+	"common_footer_link_stickers": "สติกเกอร์",
+	"common_footer_link_flyers": "ใบปลิว",
+	"common_footer_link_business": "บิตคอยน์สำหรับธุรกิจ"
 }

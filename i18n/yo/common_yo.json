@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "yo"
 	},
 	"common_footer_follow_first_half": "Tẹ̀lé wa lórí Nostr nípà wíwá",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "Ilé-iṣẹ́ Iṣiro Iṣẹ́ Amẹ́ríkà — Itọ́ka Iye Olùmúlò (CPI)",
 	"common_language_switcher_add_language": "Ṣàfikún èdè",
 	"common_site_tagline": "Ẹ̀kọ́ Bitcoin fún gbogbo ènìyàn.",
-	"common_sticker_files_print_these": "TẸ ÀWỌN WỌ̀NYÍ NÍ TẸ̀ KAN"
+	"common_sticker_files_print_these": "TẸ ÀWỌN WỌ̀NYÍ NÍ TẸ̀ KAN",
+	"common_footer_link_inflation": "Ìwọ̀n-owó-òjijì",
+	"common_footer_link_bank_runs": "Ìsáré ilé-ìfowópamọ́",
+	"common_footer_link_wallets": "Ìtọ́sọ́nà àpò-owó",
+	"common_footer_link_buy": "Bí a ṣe ń rà",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "Ṣiṣẹ́ node kan",
+	"common_footer_link_stickers": "Àwọn sítíkà",
+	"common_footer_link_flyers": "Àwọn ìwé-ìpolówó",
+	"common_footer_link_business": "Bitcoin fún iṣẹ́ òwò"
 }

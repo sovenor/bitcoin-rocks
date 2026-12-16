@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "pa"
 	},
 	"common_footer_follow_first_half": "ਕਿਸੇ ਵੀ Nostr ਕਲਾਇੰਟ ਵਿੱਚ ਖੋਜ ਕੇ",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "U.S. Bureau of Labor Statistics — ਖਪਤਕਾਰ ਮੁੱਲ ਸੂਚਕਾਂਕ (CPI)",
 	"common_language_switcher_add_language": "ਭਾਸ਼ਾ ਜੋੜੋ",
 	"common_site_tagline": "ਸਾਰਿਆਂ ਲਈ ਬਿਟਕੌਇਨ ਸਿੱਖਿਆ।",
-	"common_sticker_files_print_these": "ਇਨ੍ਹਾਂ ਨੂੰ ਇੱਕ ਕਲਿੱਕ ਨਾਲ ਪ੍ਰਿੰਟ ਕਰੋ"
+	"common_sticker_files_print_these": "ਇਨ੍ਹਾਂ ਨੂੰ ਇੱਕ ਕਲਿੱਕ ਨਾਲ ਪ੍ਰਿੰਟ ਕਰੋ",
+	"common_footer_link_inflation": "ਮਹਿੰਗਾਈ",
+	"common_footer_link_bank_runs": "ਬੈਂਕ ਰਨ",
+	"common_footer_link_wallets": "ਵਾਲਿਟ ਗਾਈਡ",
+	"common_footer_link_buy": "ਕਿਵੇਂ ਖਰੀਦੀਏ",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "ਨੋਡ ਚਲਾਓ",
+	"common_footer_link_stickers": "ਸਟਿੱਕਰ",
+	"common_footer_link_flyers": "ਪਰਚੇ",
+	"common_footer_link_business": "ਕਾਰੋਬਾਰਾਂ ਲਈ ਬਿਟਕੋਇਨ"
 }

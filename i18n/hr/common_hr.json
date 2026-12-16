@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "hr"
 	},
 	"common_footer_follow_first_half": "Pratite nas na Nostru pretragom",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "U.S. Bureau of Labor Statistics — indeks potrošačkih cijena (CPI)",
 	"common_language_switcher_add_language": "Dodaj jezik",
 	"common_site_tagline": "Bitcoin edukacija za sve.",
-	"common_sticker_files_print_these": "Tiskajte ovo u jednom kliku"
+	"common_sticker_files_print_these": "Tiskajte ovo u jednom kliku",
+	"common_footer_link_inflation": "Inflacija",
+	"common_footer_link_bank_runs": "Navale na banke",
+	"common_footer_link_wallets": "Vodič za novčanike",
+	"common_footer_link_buy": "Kako kupiti",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "Pokrenite čvor",
+	"common_footer_link_stickers": "Naljepnice",
+	"common_footer_link_flyers": "Letci",
+	"common_footer_link_business": "Bitcoin za tvrtke"
 }
