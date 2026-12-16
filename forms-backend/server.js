@@ -925,6 +925,11 @@ app.listen(PORT, () => {
 // the per-currency cache is served as-is; the lazy on-cache-miss path in
 // inflation-stats.js remains a fallback for cold boots / a missed day.
 //
+// Also force-refreshes once on startup (mirrors voteforbetter.money's
+// instrumentation.ts), so a restart — e.g. the redeploy Railway triggers when
+// an API key variable is rotated — picks up fresh data immediately instead of
+// serving cached blanks until the next 14:00 UTC run.
+//
 // Implemented with a self-rescheduling setTimeout (no cron dependency).
 // Assumes a single backend instance — consistent with the file-based cache,
 // which already assumes a single writer.
@@ -957,5 +962,10 @@ function scheduleDailyInflationRefresh() {
     }
   }, delay);
 }
+
+console.log('[scheduler] Server started — running initial inflation refresh...');
+refreshAllCurrencies().catch((err) => {
+  console.error('[scheduler] Initial inflation refresh failed:', err.message);
+});
 
 scheduleDailyInflationRefresh();
