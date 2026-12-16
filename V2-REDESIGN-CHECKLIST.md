@@ -288,7 +288,7 @@ For each language, for every namespace: (a) find keys whose English value change
 
 - [x] **Phase A complete (2026-04-23):** Diff script + snapshot + apply-translations tooling + workflow file all in place.
 - [x] **Phase A+ complete (2026-04-23):** 43 dead `sticker-files/<lang>/index` namespaces consolidated into `common_sticker_files_print_these` + `sticker-files/index`.
-- [ ] For each language below, run the workflow, translate everything flagged, update `@metadata.last-updated`, and re-run `scripts/audit-translation.js <lang>` to confirm no English strings leaked in.
+- [ ] For each language below, run the workflow, translate everything flagged, update `@metadata.last-updated`, and re-run `scripts/i18n-audit/verify-language.js <lang>` to confirm no English strings leaked in.
 
 Languages (54 non-English — tick each off when its updated + missing keys are fully translated):
 

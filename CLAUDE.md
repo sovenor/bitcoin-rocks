@@ -70,7 +70,7 @@ slash commands under `.claude/commands/`:
 ```bash
 npm run dev        # Next dev server on localhost:3000 (Turbopack)
 npm run build      # Production build (~4,700 prerendered routes)
-npm run lint       # ESLint
+npm run lint       # ESLint (flat config; `next lint` was removed in Next 16)
 npm run typecheck  # TypeScript strict mode
 
 # i18n audit / refresh

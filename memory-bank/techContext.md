@@ -200,8 +200,8 @@ No jQuery. No jquery.i18n. No static-site HTML injection scripts. All the legacy
 ### Deployment Process
 1. Make changes on a feature branch.
 2. `npm run build` + `npm run lint` + `npm run typecheck` locally.
-3. Commit, push, open a PR.
-4. After merge to `main`, Railway auto-redeploys (Next server).
+3. Commit, merge to `main`, and push to all remotes.
+4. Deploy with the Railway CLI: `npm run deploy:frontend` (and/or `deploy:backend`, `deploy:all`). Railway is NOT connected to GitHub for auto-deploy — GitHub is a code backup only.
 5. Verify live on `bitcoin.rocks`.
 
 ## Technical Constraints
