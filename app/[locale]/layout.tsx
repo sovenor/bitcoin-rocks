@@ -87,6 +87,16 @@ export default async function LocaleLayout({
 	return (
 		<html lang={locale} dir={dir}>
 			<head>
+				{/*
+				 * Warm up the Typekit connections before the stylesheet is
+				 * discovered. Font files on use.typekit.net are fetched with CORS
+				 * (needs `crossOrigin`); the stylesheet itself isn't, so it gets
+				 * its own plain connection. p.typekit.net serves the kit's
+				 * chained @import.
+				 */}
+				<link rel="preconnect" href="https://use.typekit.net" />
+				<link rel="preconnect" href="https://use.typekit.net" crossOrigin="anonymous" />
+				<link rel="preconnect" href="https://p.typekit.net" />
 				{/* Adobe Typekit — Proxima Nova + Proxima Soft */}
 				<link rel="stylesheet" href={TYPEKIT_URL} />
 				{/*
