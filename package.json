@@ -7,7 +7,7 @@
 		"dev": "next dev --turbopack",
 		"build": "next build",
 		"start": "next start",
-		"lint": "next lint",
+		"lint": "eslint .",
 		"typecheck": "tsc --noEmit",
 		"deploy:frontend": "cd deploy/frontend-railway && railway up --ci",
 		"deploy:backend": "cd forms-backend && railway up --ci",

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 
 /**
  * Global (non-localized) 404 page.
@@ -40,9 +41,9 @@ export default function NotFound() {
 							className="container-inflation-button"
 							style={{ marginTop: "32px" }}
 						>
-							<a href="/en" className="inflation-button">
+							<Link href="/en" className="inflation-button">
 								Back to Home
-							</a>
+							</Link>
 						</div>
 					</div>
 				</div>

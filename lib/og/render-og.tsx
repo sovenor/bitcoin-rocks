@@ -107,6 +107,8 @@ export async function renderOgImage({
 					direction: isRtl ? "rtl" : "ltr",
 				}}
 			>
+				{/* Satori (ImageResponse) only understands plain <img>. */}
+				{/* eslint-disable-next-line @next/next/no-img-element */}
 				<img
 					src={logoDataUrl}
 					alt=""
