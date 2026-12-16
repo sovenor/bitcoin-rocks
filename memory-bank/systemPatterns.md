@@ -15,7 +15,7 @@ As of April 2026, bitcoin.rocks runs on **Next.js 16 + React 19 + TypeScript + T
           │                             │                          │
           ▼                             ▼                          ▼
 ┌──────────────────────┐    ┌──────────────────────┐    ┌──────────────────────┐
-│ next-intl i18n       │    │  middleware.ts       │    │   GA4 gtag.js        │
+│ next-intl i18n       │    │  proxy.ts            │    │   GA4 gtag.js        │
 │ messages loaded      │    │  Accept-Language     │    │   Custom events for  │
 │ from i18n/*.json     │    │  → /<lang>/ redirect │    │   language + curr    │
 │ (flat snake_case     │    │  Cookie persistence  │    │   selection          │
@@ -42,7 +42,7 @@ As of April 2026, bitcoin.rocks runs on **Next.js 16 + React 19 + TypeScript + T
 - **No CMS.** Content lives as `i18n/<locale>/*.json` (translations) + typed TS data files in `lib/` (page shapes). Everything is in git; translator workflow is file-based.
 
 #### 2. Locale-Aware Routing Pattern
-- `middleware.ts` runs `createMiddleware(routing)` from next-intl. `localePrefix: "always"` means URLs are always `/<lang>/<slug>` (e.g. `/en/inflation`).
+- `proxy.ts` (Next 16's name for middleware) runs `createMiddleware(routing)` from next-intl. `localePrefix: "always"` means URLs are always `/<lang>/<slug>` (e.g. `/en/inflation`).
 - First-visit users hitting `/` get redirected to `/<accept-language-match>` + a `NEXT_LOCALE` cookie.
 - `lib/i18n/navigation.ts` re-exports `createNavigation(routing)` helpers so `<Link href="/inflation">` resolves to `/<current-locale>/inflation` automatically.
 - RTL languages (`ar`, `fa`, `he`, `ur`) render with `<html dir="rtl">` — set once in `app/[locale]/layout.tsx` from `RTL_LOCALES` in `lib/i18n/config.ts`.
@@ -120,7 +120,7 @@ Every page renders the same `<Navbar>` + `<Footer>` from `app/[locale]/layout.ts
 
 ### Translation Loading Flow
 ```
-Request arrives → middleware.ts matches locale → next.config.ts createNextIntlPlugin
+Request arrives → proxy.ts matches locale → next.config.ts createNextIntlPlugin
 → request.ts: getRequestConfig({ requestLocale }) → load DEFAULT_NAMESPACES via load-messages.ts
 → [locale]/layout.tsx: setRequestLocale(locale) + NextIntlClientProvider({messages})
 → Server Components resolve t() at render time → translated HTML in initial response
@@ -153,7 +153,7 @@ lib/
   business/ | buy/ | sticker-files/   # section-specific data
   pages.ts                       # canonical page registry
   site.ts | sticker-languages.ts # site-wide constants
-middleware.ts | next.config.ts   # request-time config
+proxy.ts | next.config.ts        # request-time config
 i18n/<locale>/*.json             # translation data (source of truth)
 public/                          # static assets (images, PNGs, llms.txt)
 forms-backend/                   # separate Railway service (untouched)

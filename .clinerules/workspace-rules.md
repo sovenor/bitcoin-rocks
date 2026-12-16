@@ -98,7 +98,7 @@ lib/
   pages.ts           # canonical page registry (slug + namespace + published flag + sitemap priority)
   site.ts            # site-wide constants (SITE_ORIGIN, brand, GA id, buildUrl helper)
   sticker-languages.ts
-middleware.ts        # next-intl middleware (locale detection + cookie persistence)
+proxy.ts             # next-intl middleware (locale detection + cookie persistence)
 next.config.ts       # redirects, headers, next-intl plugin
 public/              # static assets (/img/*, /favicons/*, /sticker-files/*, /business/files/*, /business/sticker-files/*, /llms.txt, /llms-full.txt)
 i18n/                # translation JSON files (unchanged from legacy — one file per page per language)
