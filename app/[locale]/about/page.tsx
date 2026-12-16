@@ -25,23 +25,27 @@ export async function generateMetadata({
 	const t = await getPageTranslations(locale as Locale, ABOUT.namespace);
 	const title = t(ABOUT.titleKey);
 	const description = t(ABOUT.descriptionKey);
+	// The about title already names the brand ("About bitcoin.rocks — …"),
+	// so skip the layout's "| bitcoin.rocks" suffix when it does.
+	const namesBrand = title.includes("bitcoin.rocks");
+	const fullTitle = namesBrand ? title : `${title} | bitcoin.rocks`;
 
 	return {
-		title,
+		title: { absolute: fullTitle },
 		description,
 		alternates: buildAlternates({
 			locale: locale as Locale,
 			slug: ABOUT.slug,
 		}),
 		openGraph: {
-			title: `${title} | bitcoin.rocks`,
+			title: fullTitle,
 			description,
 			type: "article",
 			url: `https://bitcoin.rocks/${locale}/${ABOUT.slug}`,
 		},
 		twitter: {
 			card: "summary_large_image",
-			title: `${title} | bitcoin.rocks`,
+			title: fullTitle,
 			description,
 		},
 	};

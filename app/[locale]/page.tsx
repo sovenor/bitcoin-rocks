@@ -112,11 +112,14 @@ export async function generateMetadata({
 	const { locale } = await params;
 	const t = await getTranslations({ locale, namespace: "" });
 
+	// Social previews keep the full H1; the browser/search title is the
+	// shorter "bitcoin.rocks — Bitcoin is better money" so it isn't truncated.
 	const title = t("home_h1");
+	const documentTitle = `bitcoin.rocks — ${t("home_card_label_inflation")}`;
 	const description = t("home_intro");
 
 	return {
-		title,
+		title: { absolute: documentTitle },
 		description,
 		alternates: buildAlternates({ locale: locale as Locale, slug: "" }),
 		openGraph: {

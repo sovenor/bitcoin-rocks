@@ -29,7 +29,9 @@ export async function generateMetadata({
 		// English fallback — locale invalid or messages unavailable.
 	}
 	return {
-		title: "bitcoin.rocks",
+		// Every page title becomes "<page title> | bitcoin.rocks". Pages whose
+		// title already names the brand (home, about) opt out via `absolute`.
+		title: { default: "bitcoin.rocks", template: "%s | bitcoin.rocks" },
 		description,
 		metadataBase: new URL("https://bitcoin.rocks"),
 		icons: buildIcons(),
