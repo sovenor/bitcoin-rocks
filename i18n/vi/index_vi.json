@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-11-30",
+		"last-updated": "2026-12-16",
 		"locale": "vi"
 	},
 	"home_nav_learn": "Tìm hiểu",
@@ -11,6 +11,7 @@
 	"home_nav_about": "Giới thiệu",
 	"home_h1": "Bitcoin là tiền tốt hơn đang xây dựng một thế giới tốt đẹp hơn.",
 	"home_intro": "Bitcoin là tiền tốt hơn đang xây dựng một thế giới tốt đẹp hơn. Nhấn vào danh mục bên dưới để tìm hiểu Bitcoin cải thiện nó như thế nào, hoặc chỉ cần cuộn xuống để khám phá.",
+	"home_meta_description": "Hướng dẫn Bitcoin miễn phí, dễ hiểu cho người mới — vì sao đây là đồng tiền tốt hơn, nó đang thay đổi thế giới ra sao, và cách mua và lưu trữ an toàn. Có sẵn bằng {count} ngôn ngữ.",
 	"home_btn_money": "TIỀN TỐT HƠN",
 	"home_btn_saving": "tiết kiệm",
 	"home_btn_salary": "LƯƠNG CỦA BẠN",
@@ -63,7 +64,6 @@
 	"home_card_label_energy_6": "Khuyến khích năng lượng tái tạo",
 	"home_card_label_environment_1": "Giảm khí mê-tan",
 	"home_card_label_environment_2": "Cứu một công viên quốc gia",
-	"home_card_label_environment_3": "Ngành công nghiệp xanh nhất",
 	"home_card_label_environment_4": "Giảm khí đốt thải bỏ",
 	"home_card_label_food_1": "Giá lương thực",
 	"home_card_label_food_2": "Trang trại & đất đai",
@@ -121,7 +121,6 @@
 	"home_link_title_energy_6": "Bitcoin Khuyến Khích Năng Lượng Tái Tạo Như Thế Nào",
 	"home_link_title_environment_1": "Khai thác Bitcoin đang giảm phát thải khí methane toàn cầu",
 	"home_link_title_environment_2": "Khai thác Bitcoin đã cứu một Vườn Quốc Gia",
-	"home_link_title_environment_3": "Bitcoin là ngành công nghiệp xanh nhất trên Trái Đất!",
 	"home_link_title_environment_4": "Khai thác Bitcoin ngăn khí tự nhiên đốt bỏ gây ô nhiễm bầu khí quyển",
 	"home_link_title_food_1": "Lạm Phát Ảnh Hưởng Đến Giá Thực Phẩm Như Thế Nào",
 	"home_link_title_food_2": "Tiền Pháp Định Có Hại Cho Thực Phẩm, Trang Trại, và Đất Của Trái Đất Như Thế Nào",
@@ -164,7 +163,6 @@
 	"home_link_author_coindesk": "CoinDesk",
 	"home_link_author_daniel_batten": "Daniel Batten",
 	"home_link_author_mit_technology_review": "MIT Technology Review",
-	"home_link_author_bitcoin_is_green": "BitcoinIs.Green",
 	"home_link_author_texas_am_university": "Texas A&M University",
 	"home_link_author_saifedean_ammous": "Saifedean Ammous",
 	"home_link_author_bitcoin_magazine": "Bitcoin Magazine",

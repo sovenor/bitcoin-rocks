@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "my"
 	},
 	"common_footer_follow_first_half": "Nostr client မည်သည့်တစ်ခုတွင်မဆို",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "U.S. Bureau of Labor Statistics — Consumer Price Index (CPI)",
 	"common_language_switcher_add_language": "ဘာသာစကား ထည့်ပါ",
 	"common_site_tagline": "လူတိုင်းအတွက် Bitcoin ပညာရေး။",
-	"common_sticker_files_print_these": "၎င်းတို့ကို ကလစ် ၁ ချက်ဖြင့် ပုံနှိပ်ပါ"
+	"common_sticker_files_print_these": "၎င်းတို့ကို ကလစ် ၁ ချက်ဖြင့် ပုံနှိပ်ပါ",
+	"common_footer_link_inflation": "ငွေကြေးဖောင်းပွမှု",
+	"common_footer_link_bank_runs": "ဘဏ်ငွေထုတ်လုမှုများ",
+	"common_footer_link_wallets": "ပိုက်ဆံအိတ် လမ်းညွှန်",
+	"common_footer_link_buy": "ဝယ်ယူနည်း",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "နုတ် လည်ပတ်ပါ",
+	"common_footer_link_stickers": "စတစ်ကာများ",
+	"common_footer_link_flyers": "လက်ကမ်းစာစောင်များ",
+	"common_footer_link_business": "လုပ်ငန်းများအတွက် ဘစ်ကွိုင်း"
 }

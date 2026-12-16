@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "ko"
 	},
 	"common_footer_follow_first_half": "Nostr 클라이언트에서",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "미국 노동통계국 — 소비자물가지수(CPI)",
 	"common_language_switcher_add_language": "언어 추가",
 	"common_site_tagline": "모두를 위한 비트코인 교육.",
-	"common_sticker_files_print_these": "한 번의 클릭으로 인쇄"
+	"common_sticker_files_print_these": "한 번의 클릭으로 인쇄",
+	"common_footer_link_inflation": "인플레이션",
+	"common_footer_link_bank_runs": "뱅크런",
+	"common_footer_link_wallets": "지갑 가이드",
+	"common_footer_link_buy": "구매 방법",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "노드 운영하기",
+	"common_footer_link_stickers": "스티커",
+	"common_footer_link_flyers": "전단지",
+	"common_footer_link_business": "비즈니스를 위한 비트코인"
 }

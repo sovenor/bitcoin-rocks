@@ -109,12 +109,19 @@ const nextConfig: NextConfig = {
 	// React strict mode (sibling projects use it; catches common issues)
 	reactStrictMode: true,
 
+	// Don't advertise the framework in an `X-Powered-By` response header.
+	poweredByHeader: false,
+
 	// Security + cache headers (cribbed from ../vote-for-better-money pattern)
 	async headers() {
 		return [
 			{
 				source: "/:path*",
 				headers: [
+					// HSTS: browsers remember to use HTTPS for a year. Scoped to
+					// this host only (no includeSubDomains/preload) so it can't
+					// affect forms./git. subdomains.
+					{ key: "Strict-Transport-Security", value: "max-age=31536000" },
 					{ key: "X-Content-Type-Options", value: "nosniff" },
 					{ key: "X-Frame-Options", value: "SAMEORIGIN" },
 					{ key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },

@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-11-30",
+		"last-updated": "2026-12-16",
 		"locale": "eu"
 	},
 	"home_nav_learn": "Ikasi",
@@ -11,6 +11,7 @@
 	"home_nav_about": "Guri buruz",
 	"home_h1": "Bitcoin diru hobea da, mundu hobea eraikitzen duena.",
 	"home_intro": "Bitcoin diru hobea da, mundu hobea eraikitzen ari dena. Sakatu beheko kategoria batean Bitcoin-ek nola hobetzen duen ikasteko, edo hasi behera mugitzen esploratzeko.",
+	"home_meta_description": "Bitcoini buruzko gida doakoa eta hasiberrientzat erraza — zergatik den diru hobea, nola ari den mundua aldatzen, eta nola erosi eta modu seguruan gorde. {count} hizkuntzatan eskuragarri.",
 	"home_btn_money": "DIRU HOBEA",
 	"home_btn_saving": "aurrezten",
 	"home_btn_salary": "ZURE SOLDATA",
@@ -63,7 +64,6 @@
 	"home_card_label_energy_6": "Energia berriztagarrien pizgarriak",
 	"home_card_label_environment_1": "Metanoa murriztea",
 	"home_card_label_environment_2": "Parke nazionala salbatu zuen",
-	"home_card_label_environment_3": "Industriarik berdeena",
 	"home_card_label_environment_4": "Gas-errekuntza murrizten du",
 	"home_card_label_food_1": "Elikagaien prezioak",
 	"home_card_label_food_2": "Baserriak eta lurra",
@@ -121,7 +121,6 @@
 	"home_link_title_energy_6": "Nola pizten duen Bitcoin-ek energia berriztagarria",
 	"home_link_title_environment_1": "Nola murrizten ari den Bitcoin meatzaritza mundu-mailako metano emisioak",
 	"home_link_title_environment_2": "Nola salbatu zuen Bitcoin meatzaritzak Parke Nazional bat",
-	"home_link_title_environment_3": "Bitcoin Lurreko industriarik berdeena da!",
 	"home_link_title_environment_4": "Bitcoin meatzaritza gas naturalaren kea atmosfera kutsatzea saihesten ari da",
 	"home_link_title_food_1": "Nola eragiten dien inflazioak elikagai-prezioei",
 	"home_link_title_food_2": "Nola kaltegarria den fiat dirua elikadurarentzat, baserrientzat eta Lurreko zoruentzat",
@@ -164,7 +163,6 @@
 	"home_link_author_coindesk": "CoinDesk",
 	"home_link_author_daniel_batten": "Daniel Batten",
 	"home_link_author_mit_technology_review": "MIT Technology Review",
-	"home_link_author_bitcoin_is_green": "BitcoinIs.Green",
 	"home_link_author_texas_am_university": "Texas A&M University",
 	"home_link_author_saifedean_ammous": "Saifedean Ammous",
 	"home_link_author_bitcoin_magazine": "Bitcoin Magazine",

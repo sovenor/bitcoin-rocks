@@ -2,7 +2,7 @@
  * next-intl routing definition.
  *
  * One place that describes: supported locales, the default, how to prefix
- * them in URLs. Consumed by both `middleware.ts` and by `next-intl`'s
+ * them in URLs. Consumed by both `proxy.ts` and by `next-intl`'s
  * server helpers for the `<Link>` component (Phase 3+).
  */
 

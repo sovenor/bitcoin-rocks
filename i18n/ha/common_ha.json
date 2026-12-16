@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "ha"
 	},
 	"common_footer_follow_first_half": "Bi mu a Nostr ta hanyar bincike",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "U.S. Bureau of Labor Statistics — fihirisar farashin masu siye (CPI)",
 	"common_language_switcher_add_language": "Ƙara harshe",
 	"common_site_tagline": "Ilimin Bitcoin ga kowa.",
-	"common_sticker_files_print_these": "BUGA SU A DANNAWA 1"
+	"common_sticker_files_print_these": "BUGA SU A DANNAWA 1",
+	"common_footer_link_inflation": "Hauhawar farashi",
+	"common_footer_link_bank_runs": "Guguwar banki",
+	"common_footer_link_wallets": "Jagoran walat",
+	"common_footer_link_buy": "Yadda ake saya",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "Gudanar da node",
+	"common_footer_link_stickers": "Sitika",
+	"common_footer_link_flyers": "Takardun talla",
+	"common_footer_link_business": "Bitcoin don kasuwanci"
 }

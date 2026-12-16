@@ -13,7 +13,7 @@ As of April 2026, bitcoin.rocks runs on **Next.js 16 + React 19 + TypeScript + T
 
 ### Server Technologies
 - **Next server on Railway** (long-running Node process; matches sibling projects)
-- **Middleware-based locale detection** via `middleware.ts` at repo root (next-intl auto-redirects `/` → `/<lang>` on first visit, persists the choice in a `NEXT_LOCALE` cookie)
+- **Middleware-based locale detection** via `proxy.ts` at repo root (Next 16's name for middleware) (next-intl auto-redirects `/` → `/<lang>` on first visit, persists the choice in a `NEXT_LOCALE` cookie)
 - **forms-backend/** is a separate Railway service — untouched by the frontend migration. All sticker/sign/postcard/business form submissions POST to its existing URLs; the inflation-stats endpoint at `forms.bitcoin.rocks/api/inflation-stats` serves the live FRED/CPI data.
 
 ### Development Tools
@@ -103,7 +103,7 @@ bitcoin-rocks/
 │   ├── sticker-files/            # 219 downloadable PNGs across 43 sticker-languages
 │   ├── business/files/, business/sticker-files/   # Business-kit PDFs + sticker PNGs
 │   ├── llms.txt, llms-full.txt   # AI-crawler content files
-├── middleware.ts                 # next-intl middleware (locale detection + cookie persistence)
+├── proxy.ts                      # next-intl middleware (locale detection + cookie persistence)
 ├── next.config.ts                # redirects (33 legacy slugs), security headers, long-cache asset headers
 ├── package.json                  # npm scripts + deps
 ├── tsconfig.json                 # TypeScript strict-mode config with @/* path alias
@@ -153,7 +153,7 @@ No jQuery. No jquery.i18n. No static-site HTML injection scripts. All the legacy
 - `redirects()` with 33 permanent redirects ported from the legacy `nginx.conf` (e.g. `/gold` → `/bitcoin-vs-gold`, `/kit` → `/business/kit`, `/inflation.html` → `/inflation`)
 - Wrapped with `createNextIntlPlugin('./lib/i18n/request.ts')`
 
-### `middleware.ts`
+### `proxy.ts`
 - `createMiddleware(routing)` (from next-intl)
 - Matcher: `/((?!api|_next|_vercel|.*\\..*).*)` (skips Next internals + any path containing a dot, so static files bypass i18n)
 - Handles `/` → Accept-Language-matched locale redirect on first visit + cookie persistence
@@ -200,8 +200,8 @@ No jQuery. No jquery.i18n. No static-site HTML injection scripts. All the legacy
 ### Deployment Process
 1. Make changes on a feature branch.
 2. `npm run build` + `npm run lint` + `npm run typecheck` locally.
-3. Commit, push, open a PR.
-4. After merge to `main`, Railway auto-redeploys (Next server).
+3. Commit, merge to `main`, and push to all remotes.
+4. Deploy with the Railway CLI: `npm run deploy:frontend` (and/or `deploy:backend`, `deploy:all`). Railway is NOT connected to GitHub for auto-deploy — GitHub is a code backup only.
 5. Verify live on `bitcoin.rocks`.
 
 ## Technical Constraints

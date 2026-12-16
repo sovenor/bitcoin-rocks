@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "fa"
 	},
 	"common_footer_follow_first_half": "ما را در Nostr با جستجوی",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "اداره آمار کار ایالات متحده — شاخص قیمت مصرف‌کننده (CPI)",
 	"common_language_switcher_add_language": "افزودن زبان",
 	"common_site_tagline": "آموزش بیت‌کوین برای همه.",
-	"common_sticker_files_print_these": "این‌ها را با یک کلیک چاپ کنید"
+	"common_sticker_files_print_these": "این‌ها را با یک کلیک چاپ کنید",
+	"common_footer_link_inflation": "تورم",
+	"common_footer_link_bank_runs": "هجوم بانکی",
+	"common_footer_link_wallets": "راهنمای کیف پول",
+	"common_footer_link_buy": "نحوه خرید",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "یک نود اجرا کنید",
+	"common_footer_link_stickers": "برچسب‌ها",
+	"common_footer_link_flyers": "بروشورها",
+	"common_footer_link_business": "بیت‌کوین برای کسب‌وکار"
 }

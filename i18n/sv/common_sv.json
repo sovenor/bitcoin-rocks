@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "sv"
 	},
 	"common_footer_follow_first_half": "Följ oss på Nostr genom att söka efter",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "U.S. Bureau of Labor Statistics — Konsumentprisindex (KPI)",
 	"common_language_switcher_add_language": "Lägg till språk",
 	"common_site_tagline": "Bitcoin-utbildning för alla.",
-	"common_sticker_files_print_these": "SKRIV UT DESSA MED 1 KLICK"
+	"common_sticker_files_print_these": "SKRIV UT DESSA MED 1 KLICK",
+	"common_footer_link_inflation": "Inflation",
+	"common_footer_link_bank_runs": "Bankrusningar",
+	"common_footer_link_wallets": "Plånboksguide",
+	"common_footer_link_buy": "Så köper du",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "Kör en nod",
+	"common_footer_link_stickers": "Klistermärken",
+	"common_footer_link_flyers": "Flygblad",
+	"common_footer_link_business": "Bitcoin för företag"
 }

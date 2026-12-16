@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-11-30",
+		"last-updated": "2026-12-16",
 		"locale": "ko"
 	},
 	"home_nav_learn": "배우기",
@@ -11,6 +11,7 @@
 	"home_nav_about": "소개",
 	"home_h1": "비트코인은 더 나은 세상을 건설하는 더 나은 화폐입니다.",
 	"home_intro": "비트코인은 더 나은 세상을 만드는 더 나은 화폐입니다. 아래 카테고리를 눌러 비트코인이 어떻게 세상을 더 낫게 만드는지 알아보거나, 스크롤하여 탐색하세요.",
+	"home_meta_description": "초보자를 위한 무료 비트코인 가이드 — 왜 더 나은 돈인지, 어떻게 세상을 바꾸고 있는지, 그리고 안전하게 구매하고 보관하는 방법. {count}개 언어로 제공됩니다.",
 	"home_btn_money": "더 나은 화폐",
 	"home_btn_saving": "저축",
 	"home_btn_salary": "급여",
@@ -63,7 +64,6 @@
 	"home_card_label_energy_6": "재생 가능 에너지 인센티브",
 	"home_card_label_environment_1": "메탄 감축",
 	"home_card_label_environment_2": "국립공원을 살리다",
-	"home_card_label_environment_3": "가장 친환경적인 산업",
 	"home_card_label_environment_4": "플레어 가스 감축",
 	"home_card_label_food_1": "식료품 가격",
 	"home_card_label_food_2": "농장과 토양",
@@ -121,7 +121,6 @@
 	"home_link_title_energy_6": "비트코인이 재생 에너지를 어떻게 촉진하는지",
 	"home_link_title_environment_1": "비트코인 채굴이 전 세계 메탄 배출을 어떻게 줄이는지",
 	"home_link_title_environment_2": "비트코인 채굴이 국립공원을 어떻게 구했는지",
-	"home_link_title_environment_3": "비트코인은 지구상에서 가장 친환경적인 산업입니다!",
 	"home_link_title_environment_4": "비트코인 채굴이 방출되는 천연가스가 대기를 오염시키는 것을 방지하고 있습니다",
 	"home_link_title_food_1": "인플레이션이 식품 가격에 어떤 영향을 미치는지",
 	"home_link_title_food_2": "법정화폐가 식품, 농장, 토양에 어떻게 나쁜지",
@@ -164,7 +163,6 @@
 	"home_link_author_coindesk": "CoinDesk",
 	"home_link_author_daniel_batten": "Daniel Batten",
 	"home_link_author_mit_technology_review": "MIT Technology Review",
-	"home_link_author_bitcoin_is_green": "BitcoinIs.Green",
 	"home_link_author_texas_am_university": "Texas A&M University",
 	"home_link_author_saifedean_ammous": "Saifedean Ammous",
 	"home_link_author_bitcoin_magazine": "Bitcoin Magazine",

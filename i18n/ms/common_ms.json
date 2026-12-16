@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "ms"
 	},
 	"common_footer_follow_first_half": "Cari di mana-mana klien Nostr untuk",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "U.S. Bureau of Labor Statistics — Consumer Price Index (CPI)",
 	"common_language_switcher_add_language": "Tambah bahasa",
 	"common_site_tagline": "Pendidikan Bitcoin untuk semua orang.",
-	"common_sticker_files_print_these": "CETAK INI DENGAN 1 KLIK"
+	"common_sticker_files_print_these": "CETAK INI DENGAN 1 KLIK",
+	"common_footer_link_inflation": "Inflasi",
+	"common_footer_link_bank_runs": "Larian bank",
+	"common_footer_link_wallets": "Panduan dompet",
+	"common_footer_link_buy": "Cara membeli",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "Jalankan nod",
+	"common_footer_link_stickers": "Pelekat",
+	"common_footer_link_flyers": "Risalah",
+	"common_footer_link_business": "Bitcoin untuk perniagaan"
 }

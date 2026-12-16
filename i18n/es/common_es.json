@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "es"
 	},
 	"common_footer_follow_first_half": "Síguenos en Nostr buscando",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "Oficina de Estadísticas Laborales de EE. UU. — Índice de Precios al Consumidor (IPC)",
 	"common_language_switcher_add_language": "Añadir un idioma",
 	"common_site_tagline": "Educación sobre Bitcoin para todos.",
-	"common_sticker_files_print_these": "IMPRÍMELAS CON 1 CLIC"
+	"common_sticker_files_print_these": "IMPRÍMELAS CON 1 CLIC",
+	"common_footer_link_inflation": "Inflación",
+	"common_footer_link_bank_runs": "Corridas bancarias",
+	"common_footer_link_wallets": "Guía de billeteras",
+	"common_footer_link_buy": "Cómo comprar",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "Ejecuta un nodo",
+	"common_footer_link_stickers": "Pegatinas",
+	"common_footer_link_flyers": "Folletos",
+	"common_footer_link_business": "Bitcoin para negocios"
 }

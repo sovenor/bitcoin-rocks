@@ -116,7 +116,7 @@ export function LanguageSwitcher() {
 					language_selected: "custom",
 				});
 			}
-			window.location.href = entry.url;
+			window.location.assign(entry.url);
 			return;
 		}
 
@@ -183,6 +183,7 @@ export function LanguageSwitcher() {
 					<button
 						type="button"
 						role="option"
+						aria-selected={false}
 						onClick={() =>
 							handleSelect({
 								code: "custom",

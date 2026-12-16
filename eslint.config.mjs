@@ -1,27 +1,20 @@
-import { dirname } from "path";
-import { fileURLToPath } from "url";
-import { FlatCompat } from "@eslint/eslintrc";
+import { defineConfig, globalIgnores } from "eslint/config";
+import nextVitals from "eslint-config-next/core-web-vitals";
+import nextTs from "eslint-config-next/typescript";
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = dirname(__filename);
-
-const compat = new FlatCompat({
-	baseDirectory: __dirname,
-});
-
-const eslintConfig = [
-	...compat.extends("next/core-web-vitals", "next/typescript"),
-	{
-		ignores: [
-			"legacy/**",
-			"jquery/**",
-			"forms-backend/**",
-			"scripts/**",
-			".next/**",
-			"node_modules/**",
-			"*.html",
-		],
-	},
-];
+// Next 16 removed `next lint`; ESLint runs directly against this flat config.
+// eslint-config-next 16 ships native flat configs, so no FlatCompat shim.
+const eslintConfig = defineConfig([
+	...nextVitals,
+	...nextTs,
+	globalIgnores([
+		"forms-backend/**",
+		"scripts/**",
+		"deploy/**",
+		".next/**",
+		"node_modules/**",
+		"next-env.d.ts",
+	]),
+]);
 
 export default eslintConfig;

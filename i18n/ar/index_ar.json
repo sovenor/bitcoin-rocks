@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-11-30",
+		"last-updated": "2026-12-16",
 		"locale": "ar"
 	},
 	"home_nav_learn": "تعلّم",
@@ -11,6 +11,7 @@
 	"home_nav_about": "حول",
 	"home_h1": "البيتكوين مال أفضل يبني عالماً أفضل.",
 	"home_intro": "البيتكوين نقود أفضل تبني عالماً أفضل. اضغط على فئة أدناه لتعرف كيف يجعلها البيتكوين أفضل، أو ابدأ بالتمرير لاستكشاف.",
+	"home_meta_description": "دليل مجاني وسهل للمبتدئين عن البيتكوين — لماذا هو مال أفضل، وكيف يغيّر العالم، وكيف تشتريه وتحفظه بأمان. متوفر بـ {count} لغة.",
 	"home_btn_money": "نقود أفضل",
 	"home_btn_saving": "الادخار",
 	"home_btn_salary": "راتبك",
@@ -63,7 +64,6 @@
 	"home_card_label_energy_6": "حوافز الطاقة المتجددة",
 	"home_card_label_environment_1": "تقليل الميثان",
 	"home_card_label_environment_2": "أنقذ متنزهاً وطنياً",
-	"home_card_label_environment_3": "الصناعة الأكثر خضرة",
 	"home_card_label_environment_4": "يقلل الغاز المحروق",
 	"home_card_label_food_1": "أسعار الطعام",
 	"home_card_label_food_2": "المزارع والتربة",
@@ -121,7 +121,6 @@
 	"home_link_title_energy_6": "كيف يحفز البيتكوين الطاقة المتجددة",
 	"home_link_title_environment_1": "كيف يقلل تعدين البيتكوين انبعاثات الميثان العالمية",
 	"home_link_title_environment_2": "كيف أنقذ تعدين البيتكوين متنزهاً وطنياً",
-	"home_link_title_environment_3": "البيتكوين هو أكثر صناعة صديقة للبيئة على وجه الأرض!",
 	"home_link_title_environment_4": "تعدين البيتكوين يمنع الغاز الطبيعي المحترق من تلويث الغلاف الجوي",
 	"home_link_title_food_1": "كيف يؤثر التضخم على أسعار الغذاء",
 	"home_link_title_food_2": "كيف تضر النقود الورقية بالغذاء والمزارع وتربة الأرض",
@@ -164,7 +163,6 @@
 	"home_link_author_coindesk": "CoinDesk",
 	"home_link_author_daniel_batten": "Daniel Batten",
 	"home_link_author_mit_technology_review": "MIT Technology Review",
-	"home_link_author_bitcoin_is_green": "BitcoinIs.Green",
 	"home_link_author_texas_am_university": "Texas A&M University",
 	"home_link_author_saifedean_ammous": "Saifedean Ammous",
 	"home_link_author_bitcoin_magazine": "Bitcoin Magazine",

@@ -46,7 +46,6 @@ const SUPPORTED_CURRENCIES = [
 	"NZD",
 ] as const;
 
-type CurrencyCode = (typeof SUPPORTED_CURRENCIES)[number];
 
 // Exact shape mirrors `forms-backend/inflation-stats.js` response.
 // All numeric-ish fields arrive as strings or numbers — we stringify in

@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "zu"
 	},
 	"common_footer_follow_first_half": "Silandele ku-Nostr ngokucinga",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "U.S. Bureau of Labor Statistics — Consumer Price Index (CPI)",
 	"common_language_switcher_add_language": "Engeza ulimi",
 	"common_site_tagline": "Imfundo ye-Bitcoin yawo wonke umuntu.",
-	"common_sticker_files_print_these": "PHRINTA LEZI NGOKUCHOFOZA OKUKODWA"
+	"common_sticker_files_print_these": "PHRINTA LEZI NGOKUCHOFOZA OKUKODWA",
+	"common_footer_link_inflation": "Ukwehla kwenani lemali",
+	"common_footer_link_bank_runs": "Ukugijimela amabhange",
+	"common_footer_link_wallets": "Umhlahlandlela wesikhwama",
+	"common_footer_link_buy": "Indlela yokuthenga",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "Qhuba i-node",
+	"common_footer_link_stickers": "Izitikha",
+	"common_footer_link_flyers": "Amaphepha esaziso",
+	"common_footer_link_business": "I-Bitcoin yamabhizinisi"
 }

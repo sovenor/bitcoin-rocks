@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "tr"
 	},
 	"common_footer_follow_first_half": "Herhangi bir Nostr istemcisinde",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "ABD Çalışma İstatistikleri Bürosu — Tüketici Fiyat Endeksi (TÜFE)",
 	"common_language_switcher_add_language": "Dil ekle",
 	"common_site_tagline": "Herkes için Bitcoin eğitimi.",
-	"common_sticker_files_print_these": "BUNLARI 1 TIKLA YAZDIR"
+	"common_sticker_files_print_these": "BUNLARI 1 TIKLA YAZDIR",
+	"common_footer_link_inflation": "Enflasyon",
+	"common_footer_link_bank_runs": "Banka hücumları",
+	"common_footer_link_wallets": "Cüzdan rehberi",
+	"common_footer_link_buy": "Nasıl satın alınır",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "Düğüm çalıştırın",
+	"common_footer_link_stickers": "Çıkartmalar",
+	"common_footer_link_flyers": "El ilanları",
+	"common_footer_link_business": "İşletmeler için Bitcoin"
 }

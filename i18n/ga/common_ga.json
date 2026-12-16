@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "ga"
 	},
 	"common_footer_follow_first_half": "Lean sinn ar Nostr trí chuardach a dhéanamh ar",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "U.S. Bureau of Labor Statistics — innéacs praghsanna tomhaltóirí (CPI)",
 	"common_language_switcher_add_language": "Cuir teanga leis",
 	"common_site_tagline": "Oideachas Bitcoin do gach duine.",
-	"common_sticker_files_print_these": "PRIONTÁIL IAD I 1 CHLICEÁIL"
+	"common_sticker_files_print_these": "PRIONTÁIL IAD I 1 CHLICEÁIL",
+	"common_footer_link_inflation": "Boilsciú",
+	"common_footer_link_bank_runs": "Rití ar bhainc",
+	"common_footer_link_wallets": "Treoir sparán",
+	"common_footer_link_buy": "Conas a cheannach",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "Rith nód",
+	"common_footer_link_stickers": "Greamáin",
+	"common_footer_link_flyers": "Bileoga",
+	"common_footer_link_business": "Bitcoin do ghnólachtaí"
 }

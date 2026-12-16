@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "he"
 	},
 	"common_footer_follow_first_half": "עקבו אחרינו ב-Nostr על ידי חיפוש",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "הלשכה האמריקאית לסטטיסטיקה של עבודה — מדד מחירים לצרכן (CPI)",
 	"common_language_switcher_add_language": "הוסף שפה",
 	"common_site_tagline": "חינוך ביטקוין לכולם.",
-	"common_sticker_files_print_these": "הדפס אלה בלחיצה אחת"
+	"common_sticker_files_print_these": "הדפס אלה בלחיצה אחת",
+	"common_footer_link_inflation": "אינפלציה",
+	"common_footer_link_bank_runs": "ריצות על הבנק",
+	"common_footer_link_wallets": "מדריך ארנקים",
+	"common_footer_link_buy": "איך לקנות",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "הפעילו צומת",
+	"common_footer_link_stickers": "מדבקות",
+	"common_footer_link_flyers": "פליירים",
+	"common_footer_link_business": "ביטקוין לעסקים"
 }

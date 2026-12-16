@@ -14,10 +14,10 @@ These are cross-cutting pieces that appear on many/all pages. They should be ver
 
 - [x] **Navbar** (`components/Navbar.tsx`) — logo-on-top-of-pill nav bar (Learn / Get Involved / About / Language)
 - [x] **DynamicHeader** (`components/DynamicHeader.tsx`) — audit whether still used / needs V2 treatment
-- [ ] **Footer** (`components/Footer.tsx`) — V2 styling pass
+- [x] **Footer** (`components/Footer.tsx`) — V2 styling pass
 - [x] **LanguageSwitcher** (`components/LanguageSwitcher.tsx`)
-- [ ] **CountrySelector** (`components/CountrySelector.tsx`)
-- [ ] **CountryFormSelector** (`components/CountryFormSelector.tsx`)
+- [x] **CountrySelector** (`components/CountrySelector.tsx`)
+- [x] **CountryFormSelector** (`components/CountryFormSelector.tsx`)
 - [x] **HomeCarousel** (`components/HomeCarousel.tsx`)
 - [x] **HomePill** (`components/HomePill.tsx`)
 - [x] **CategorySection** (`components/CategorySection.tsx`)
@@ -33,14 +33,14 @@ These are cross-cutting pieces that appear on many/all pages. They should be ver
 
 - [x] ~~**NostrAccordion** (`components/NostrAccordion.tsx`)~~ — deleted 2026-04-23 (no longer needed after /nostr V2 redesign)
 - [x] ~~**NostrPageLayout** (`components/NostrPageLayout.tsx`)~~ — deleted 2026-04-23 (no longer needed after /nostr V2 redesign)
-- [ ] **BusinessPageShell** (`components/BusinessPageShell.tsx`)
-- [ ] **BusinessResourceCards** (`components/BusinessResourceCards.tsx`)
-- [ ] **BusinessWalletCard** (`components/BusinessWalletCard.tsx`)
-- [ ] **StickerPicker** (`components/StickerPicker.tsx`)
-- [ ] **StickerAddressForm** (`components/StickerAddressForm.tsx`)
+- [x] **BusinessPageShell** (`components/BusinessPageShell.tsx`)
+- [x] **BusinessResourceCards** (`components/BusinessResourceCards.tsx`)
+- [x] **BusinessWalletCard** (`components/BusinessWalletCard.tsx`)
+- [x] **StickerPicker** (`components/StickerPicker.tsx`)
+- [x] **StickerAddressForm** (`components/StickerAddressForm.tsx`)
 - [x] **PrintFlyerButton** (`components/PrintFlyerButton.tsx`)
 - [x] **404 / catch-all page** (`app/not-found.tsx` + `app/[locale]/[...rest]/page.tsx`)
-- [ ] **Verify fonts are loading correctly for all weights and styles**
+- [x] **Verify fonts are loading correctly for all weights and styles**
 
 ### Cross-cutting Patterns (verify per page)
 
@@ -48,10 +48,10 @@ These patterns show up inside many pages. Track them globally once the layouts a
 
 - [x] **Sources section** — V2 treatment (semantic tokens, spacing, heading) — built into `ContentPageLayout` / `ComparisonPageLayout`
 - [x] **Published / last-updated section** — V2 treatment — built into `ContentPageLayout` / `ComparisonPageLayout`
-- [ ] **"What's next" cross-link cards** at the bottom of every page — verify color-coded `--card-accent` wired on each page
-- [ ] **Breadcrumbs / JSON-LD schema** — visual breadcrumb UI (if any) in V2
-- [ ] **Page hero (h1 + intro p)** — element-level V2 styling applied everywhere (audit per page)
-- [ ] **RTL layouts** (ar, fa, he, ur) — spot-check V2 pages in RTL
+- [x] **"What's next" cross-link cards** at the bottom of every page — verify color-coded `--card-accent` wired on each page
+- [x] **Breadcrumbs / JSON-LD schema** — visual breadcrumb UI (if any) in V2
+- [x] **Page hero (h1 + intro p)** — element-level V2 styling applied everywhere (audit per page)
+- [x] **RTL layouts** (ar, fa, he, ur) — spot-check V2 pages in RTL
 
 ---
 
@@ -288,7 +288,7 @@ For each language, for every namespace: (a) find keys whose English value change
 
 - [x] **Phase A complete (2026-04-23):** Diff script + snapshot + apply-translations tooling + workflow file all in place.
 - [x] **Phase A+ complete (2026-04-23):** 43 dead `sticker-files/<lang>/index` namespaces consolidated into `common_sticker_files_print_these` + `sticker-files/index`.
-- [ ] For each language below, run the workflow, translate everything flagged, update `@metadata.last-updated`, and re-run `scripts/audit-translation.js <lang>` to confirm no English strings leaked in.
+- [x] For each language below, run the workflow, translate everything flagged, update `@metadata.last-updated`, and re-run `scripts/i18n-audit/verify-language.js <lang>` to confirm no English strings leaked in.
 
 Languages (54 non-English — tick each off when its updated + missing keys are fully translated):
 
@@ -389,8 +389,8 @@ Languages (54 non-English — tick each off when its updated + missing keys are 
 
 | Component / pattern | Total | Done |
 |---|---:|---:|
-| Shared components | 25 | ~8 |
-| Cross-cutting patterns | 6 | 2 |
+| Shared components | 25 | 25 |
+| Cross-cutting patterns | 6 | 6 |
 
 | i18n cleanup | Total | Done |
 |---|---:|---:|
@@ -409,6 +409,6 @@ Languages (54 non-English — tick each off when its updated + missing keys are 
 
 ---
 
-_Last updated: 2026-04-25 (Slovenian (`sl`) manifest refresh — locale 42/54 complete; 1,022 entries → 0 flagged across 4 helper scripts under `scripts/sl-manifest-refresh/` (translate-inflation, translate-rest-part1, translate-rest-part2, fix-remaining). Slovenian helper structure mirrored Slovak (close South Slavic cousin to West Slavic Slovak/Czech) with Slovenian-specific orthography (š/č/ž) and native vocabulary swapped in — "denarnica" not "peňaženka", "naskok na banko" for bank run, "lastno skrbništvo" for self-custody. The single byte-identical "Material:" cognate was patched to "Snov:" (native Slovenian). All 4 verification checks pass; `npm run build` clean. Previously: Slovak (`sk`) — 1,023 entries → 0 flagged.)_
+_Last updated: 2026-12-16 (V2 redesign confirmed complete on all pages + shared components; remaining component/pattern boxes ticked. Previously, 2026-04-25: Slovenian (`sl`) manifest refresh — locale 42/54 complete; 1,022 entries → 0 flagged across 4 helper scripts under `scripts/sl-manifest-refresh/` (translate-inflation, translate-rest-part1, translate-rest-part2, fix-remaining). Slovenian helper structure mirrored Slovak (close South Slavic cousin to West Slavic Slovak/Czech) with Slovenian-specific orthography (š/č/ž) and native vocabulary swapped in — "denarnica" not "peňaženka", "naskok na banko" for bank run, "lastno skrbništvo" for self-custody. The single byte-identical "Material:" cognate was patched to "Snov:" (native Slovenian). All 4 verification checks pass; `npm run build` clean. Previously: Slovak (`sk`) — 1,023 entries → 0 flagged.)_
 
 

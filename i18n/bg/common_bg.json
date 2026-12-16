@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "bg"
 	},
 	"common_footer_follow_first_half": "Следвайте ни в Nostr, като търсите",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "Бюро по статистика на труда на САЩ — Индекс на потребителските цени (CPI)",
 	"common_language_switcher_add_language": "Добави език",
 	"common_site_tagline": "Bitcoin образование за всички.",
-	"common_sticker_files_print_these": "Разпечатайте тези с един клик"
+	"common_sticker_files_print_these": "Разпечатайте тези с един клик",
+	"common_footer_link_inflation": "Инфлация",
+	"common_footer_link_bank_runs": "Банкови паники",
+	"common_footer_link_wallets": "Ръководство за портфейли",
+	"common_footer_link_buy": "Как да купите",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "Пуснете нод",
+	"common_footer_link_stickers": "Стикери",
+	"common_footer_link_flyers": "Флаери",
+	"common_footer_link_business": "Биткойн за бизнеса"
 }

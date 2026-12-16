@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "et"
 	},
 	"common_footer_follow_first_half": "Jälgige meid Nostris, otsides",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "USA Tööstatistika Amet — tarbijahinnaindeks (CPI)",
 	"common_language_switcher_add_language": "Lisa keel",
 	"common_site_tagline": "Bitcoini haridus kõigile.",
-	"common_sticker_files_print_these": "PRINDI NEED ÜHE KLÕPSUGA"
+	"common_sticker_files_print_these": "PRINDI NEED ÜHE KLÕPSUGA",
+	"common_footer_link_inflation": "Inflatsioon",
+	"common_footer_link_bank_runs": "Pangajooksud",
+	"common_footer_link_wallets": "Rahakoti juhend",
+	"common_footer_link_buy": "Kuidas osta",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "Käivita sõlm",
+	"common_footer_link_stickers": "Kleebised",
+	"common_footer_link_flyers": "Lendlehed",
+	"common_footer_link_business": "Bitcoin ettevõtetele"
 }

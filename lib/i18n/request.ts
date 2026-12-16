@@ -5,10 +5,9 @@
  * bag for the current route. `createNextIntlPlugin(...)` in `next.config.ts`
  * points at this file.
  *
- * During Phase 2 we eagerly load the two "root" namespaces (`common` +
- * `index`) so the migration stub page has something to render. Subsequent
- * phases will switch to per-page loading via `useTranslations('namespace')`
- * or pass a targeted set of namespaces into `loadMessages()`.
+ * Eagerly loads `DEFAULT_NAMESPACES` (below) for every request. Pages built
+ * on `ComparisonPageLayout` / `ContentPageLayout` load their own namespace in
+ * isolation via `getPageTranslations()` instead (see note in the list).
  */
 
 import { getRequestConfig } from "next-intl/server";

@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import { getTranslations } from "next-intl/server";
 
 import { Link } from "@/lib/i18n/navigation";
@@ -22,6 +23,18 @@ const NOSTR_URL =
 const CONTRIBUTE_URL =
 	"https://github.com/sovenor/bitcoin-rocks/blob/main/CONTRIBUTING.md";
 const CONTACT_EMAIL = "hi@bitcoin.rocks";
+
+const SITE_LINKS = [
+	{ href: "/inflation", key: "common_footer_link_inflation" },
+	{ href: "/bank-runs", key: "common_footer_link_bank_runs" },
+	{ href: "/wallets", key: "common_footer_link_wallets" },
+	{ href: "/buy", key: "common_footer_link_buy" },
+	{ href: "/lightning", key: "common_footer_link_lightning" },
+	{ href: "/bitcoin-node-guide", key: "common_footer_link_node" },
+	{ href: "/stickers", key: "common_footer_link_stickers" },
+	{ href: "/flyers", key: "common_footer_link_flyers" },
+	{ href: "/business", key: "common_footer_link_business" },
+] as const;
 
 export async function Footer() {
 	const t = await getTranslations();
@@ -51,6 +64,28 @@ export async function Footer() {
 				<p className="font-proxima text-sm text-fg-dim text-center m-0 mb-3">
 					{t("common_footer_tagline")}
 				</p>
+
+				{/* Site links — key pages one click from anywhere. */}
+				<nav
+					aria-label={t("home_nav_learn")}
+					className="flex flex-wrap justify-center items-center gap-y-1 font-proxima text-sm text-center mb-3"
+				>
+					{SITE_LINKS.map(({ href, key }, i) => (
+						<Fragment key={href}>
+							{i > 0 && (
+								<span aria-hidden="true" className="mx-2 text-[#555]">
+									·
+								</span>
+							)}
+							<Link
+								href={href}
+								className="text-fg-muted no-underline hover:text-bitcoin-orange transition-colors"
+							>
+								{t(key)}
+							</Link>
+						</Fragment>
+					))}
+				</nav>
 
 				<p className="font-proxima text-sm text-fg-dim text-center m-0">
 					<Link

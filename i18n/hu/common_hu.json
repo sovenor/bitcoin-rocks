@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "hu"
 	},
 	"common_footer_follow_first_half": "Kövess minket a Nostr-on, keresd",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "U.S. Bureau of Labor Statistics — fogyasztói árindex (CPI)",
 	"common_language_switcher_add_language": "Nyelv hozzáadása",
 	"common_site_tagline": "Bitcoin oktatás mindenkinek.",
-	"common_sticker_files_print_these": "Nyomtasd ki ezeket egy kattintással"
+	"common_sticker_files_print_these": "Nyomtasd ki ezeket egy kattintással",
+	"common_footer_link_inflation": "Infláció",
+	"common_footer_link_bank_runs": "Bankrohamok",
+	"common_footer_link_wallets": "Tárca útmutató",
+	"common_footer_link_buy": "Hogyan vásárolj",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "Futtass csomópontot",
+	"common_footer_link_stickers": "Matricák",
+	"common_footer_link_flyers": "Szórólapok",
+	"common_footer_link_business": "Bitcoin vállalkozásoknak"
 }

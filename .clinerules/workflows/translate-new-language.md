@@ -23,7 +23,7 @@ English (`i18n/en/`) is the source of truth from which we translate into all oth
 - Strings that look like they might be "universal" (they usually aren't — translate them)
 - The only exceptions are: `@metadata` fields, proper nouns (brand names like "Bitcoin", "Nostr", "FTX", "Strike"), URLs, dimensions/measurements, and currency codes
 
-**After creating all files, run the audit script to verify**: `node scripts/audit-translation.js [lang]` — this will flag any strings that are still identical to English and may need translation.
+**After creating all files, run the audit script to verify**: `node scripts/i18n-audit/verify-language.js [lang]` — this checks the manifest marker, key coverage, and flags any strings that are still identical to English and may need translation.
 
 **Important**: Use a Node.js script in `/scripts/` to create/modify JSON files with non-ASCII characters. Never use inline shell commands or `Edit` for i18n JSON files — special characters get corrupted. All i18n JSON files use **tab indentation** (`JSON.stringify(obj, null, '\t')`).
 
@@ -39,7 +39,7 @@ English (`i18n/en/`) is the source of truth from which we translate into all oth
 7. `create-inflation.js` — The inflation.json file alone (very large, ~100+ keys)
 8. `create-content.js` — Remaining content pages: bank-runs, wallets, buy, lightning, stickers, postcards, signs, flyers, get-involved
 
-Run each script individually with `node scripts/[lang]/scriptname.js`. After all scripts complete, run the audit: `node scripts/audit-translation.js [lang]`.
+Run each script individually with `node scripts/[lang]/scriptname.js`. After all scripts complete, run the audit: `node scripts/i18n-audit/verify-language.js [lang]`.
 
 **⚠️ NEVER USE `cat` HEREDOC THROUGH `Bash` TO CREATE TRANSLATION SCRIPTS.** Large `Bash` calls containing `cat` heredocs with hundreds of lines of non-ASCII text (Hebrew, Arabic, Chinese, etc.) can hang the agent session indefinitely. This happened historically during the Hebrew (he) translation attempt — the first 3 scripts were created successfully via the file-write tool, then switching to `cat` heredoc for the 4th script caused a hang that stalled the session for 2+ hours. **Always use `Write` to create translation scripts**, even though Unicode escapes are verbose for non-Latin scripts.
 

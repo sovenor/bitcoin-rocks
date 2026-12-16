@@ -73,10 +73,16 @@ export function StickerFlow({ localePrefix }: Props) {
 	const [pack, setPack] = useState<PackId | null>(null);
 	const [option, setOption] = useState<OptionId | null>(null);
 
-	// When a pack is chosen, reset the option and scroll Step 2 into view.
+	// Choosing a different pack resets the delivery option (done in the
+	// handler rather than an effect to avoid a cascading re-render).
+	const choosePack = (p: PackId) => {
+		if (p !== pack) setOption(null);
+		setPack(p);
+	};
+
+	// When a pack is chosen, scroll Step 2 into view.
 	useEffect(() => {
 		if (!pack) return;
-		setOption(null);
 		const el = step2Ref.current;
 		if (!el) return;
 		requestAnimationFrame(() => {
@@ -122,7 +128,7 @@ export function StickerFlow({ localePrefix }: Props) {
 							title={t("stickers_text_pack")}
 							description={t("stickers_text_pack_description")}
 							ctaLabel={t("stickers_btn_choose_pack")}
-							onChoose={() => setPack("text")}
+							onChoose={() => choosePack("text")}
 						/>
 						<PackCard
 							id="signs"
@@ -131,7 +137,7 @@ export function StickerFlow({ localePrefix }: Props) {
 							title={t("stickers_signs_pack")}
 							description={t("stickers_signs_pack_description")}
 							ctaLabel={t("stickers_btn_choose_pack")}
-							onChoose={() => setPack("signs")}
+							onChoose={() => choosePack("signs")}
 						/>
 						<PackCard
 							id="vote"
@@ -140,7 +146,7 @@ export function StickerFlow({ localePrefix }: Props) {
 							title={t("stickers_vote_pack")}
 							description={t("stickers_vote_pack_description")}
 							ctaLabel={t("stickers_btn_choose_pack")}
-							onChoose={() => setPack("vote")}
+							onChoose={() => choosePack("vote")}
 						/>
 					</div>
 				</div>

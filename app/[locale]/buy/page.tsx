@@ -214,7 +214,7 @@ export default async function BuyPage({
 							<WhatsNextCard
 								href={`${l}/inflation`}
 								label={t("common_next_keep_learning")}
-								title={t("bitcoin_doesnt_have_inflation")}
+								title={t("home_link_title_inflation")}
 								authorKey="common_publisher_name"
 							/>
 							<WhatsNextCard

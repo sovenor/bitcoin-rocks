@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "sw"
 	},
 	"common_footer_follow_first_half": "Tufuate kwenye Nostr kwa kutafuta",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "Ofisi ya Takwimu za Kazi ya Marekani — Faharasa ya Bei za Watumiaji (CPI)",
 	"common_language_switcher_add_language": "Ongeza lugha",
 	"common_site_tagline": "Elimu ya Bitcoin kwa kila mtu.",
-	"common_sticker_files_print_these": "CHAPISHA HIZI KWA BONYEZA MOJA"
+	"common_sticker_files_print_these": "CHAPISHA HIZI KWA BONYEZA MOJA",
+	"common_footer_link_inflation": "Mfumuko wa bei",
+	"common_footer_link_bank_runs": "Mikimbizano ya benki",
+	"common_footer_link_wallets": "Mwongozo wa pochi",
+	"common_footer_link_buy": "Jinsi ya kununua",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "Endesha nodi",
+	"common_footer_link_stickers": "Stika",
+	"common_footer_link_flyers": "Vipeperushi",
+	"common_footer_link_business": "Bitcoin kwa biashara"
 }

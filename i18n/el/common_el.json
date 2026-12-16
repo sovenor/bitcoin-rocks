@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "el"
 	},
 	"common_footer_follow_first_half": "Ακολουθήστε μας στο Nostr αναζητώντας",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "U.S. Bureau of Labor Statistics — δείκτης τιμών καταναλωτή (CPI)",
 	"common_language_switcher_add_language": "Προσθέστε μια γλώσσα",
 	"common_site_tagline": "Εκπαίδευση Bitcoin για όλους.",
-	"common_sticker_files_print_these": "ΕΚΤΥΠΩΣΤΕ ΤΑ ΜΕ 1 ΚΛΙΚ"
+	"common_sticker_files_print_these": "ΕΚΤΥΠΩΣΤΕ ΤΑ ΜΕ 1 ΚΛΙΚ",
+	"common_footer_link_inflation": "Πληθωρισμός",
+	"common_footer_link_bank_runs": "Τραπεζικοί πανικοί",
+	"common_footer_link_wallets": "Οδηγός πορτοφολιών",
+	"common_footer_link_buy": "Πώς να αγοράσετε",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "Τρέξτε έναν κόμβο",
+	"common_footer_link_stickers": "Αυτοκόλλητα",
+	"common_footer_link_flyers": "Φυλλάδια",
+	"common_footer_link_business": "Bitcoin για επιχειρήσεις"
 }

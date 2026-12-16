@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-05-07",
+		"last-updated": "2026-12-16",
 		"locale": "ja"
 	},
 	"common_footer_follow_first_half": "任意のNostrクライアントで検索して",
@@ -171,5 +171,14 @@
 	"common_source_bls_cpi": "米国労働統計局 — 消費者物価指数（CPI）",
 	"common_language_switcher_add_language": "言語を追加",
 	"common_site_tagline": "すべての人のためのビットコイン教育。",
-	"common_sticker_files_print_these": "ワンクリックで印刷"
+	"common_sticker_files_print_these": "ワンクリックで印刷",
+	"common_footer_link_inflation": "インフレ",
+	"common_footer_link_bank_runs": "取り付け騒ぎ",
+	"common_footer_link_wallets": "ウォレットガイド",
+	"common_footer_link_buy": "購入方法",
+	"common_footer_link_lightning": "Lightning",
+	"common_footer_link_node": "ノードを運用",
+	"common_footer_link_stickers": "ステッカー",
+	"common_footer_link_flyers": "チラシ",
+	"common_footer_link_business": "ビジネス向けビットコイン"
 }

@@ -3,7 +3,7 @@
 		"authors": [
 			"Satoshi"
 		],
-		"last-updated": "2026-11-30",
+		"last-updated": "2026-12-16",
 		"locale": "hi"
 	},
 	"home_nav_learn": "सीखें",
@@ -11,6 +11,7 @@
 	"home_nav_about": "हमारे बारे में",
 	"home_h1": "बिटकॉइन बेहतर पैसा है जो एक बेहतर दुनिया बना रहा है।",
 	"home_intro": "Bitcoin बेहतर मुद्रा है जो एक बेहतर दुनिया बना रही है। नीचे किसी श्रेणी पर टैप करके जानें कि Bitcoin कैसे बेहतर बनाता है, या बस स्क्रॉल करके एक्सप्लोर करें।",
+	"home_meta_description": "बिटकॉइन के लिए एक मुफ़्त, शुरुआती-अनुकूल गाइड — यह बेहतर पैसा क्यों है, यह दुनिया को कैसे बदल रहा है, और इसे सुरक्षित रूप से कैसे खरीदें और रखें। {count} भाषाओं में उपलब्ध।",
 	"home_btn_money": "बेहतर मुद्रा",
 	"home_btn_saving": "बचत",
 	"home_btn_salary": "आपकी सैलरी",
@@ -63,7 +64,6 @@
 	"home_card_label_energy_6": "नवीकरणीय प्रोत्साहन",
 	"home_card_label_environment_1": "मीथेन में कमी",
 	"home_card_label_environment_2": "एक राष्ट्रीय उद्यान बचाया",
-	"home_card_label_environment_3": "सबसे हरित उद्योग",
 	"home_card_label_environment_4": "जलाई जाने वाली गैस घटाई",
 	"home_card_label_food_1": "खाने की कीमतें",
 	"home_card_label_food_2": "खेत और मिट्टी",
@@ -121,7 +121,6 @@
 	"home_link_title_energy_6": "Bitcoin नवीकरणीय ऊर्जा को कैसे प्रोत्साहित करता है",
 	"home_link_title_environment_1": "Bitcoin माइनिंग वैश्विक मीथेन उत्सर्जन कैसे कम कर रही है",
 	"home_link_title_environment_2": "Bitcoin माइनिंग ने एक राष्ट्रीय उद्यान को कैसे बचाया",
-	"home_link_title_environment_3": "Bitcoin पृथ्वी पर सबसे हरित उद्योग है!",
 	"home_link_title_environment_4": "Bitcoin माइनिंग जलाई गई प्राकृतिक गैस को वायुमंडल प्रदूषित करने से रोक रही है",
 	"home_link_title_food_1": "मुद्रास्फीति खाद्य कीमतों को कैसे प्रभावित करती है",
 	"home_link_title_food_2": "फ़िएट मुद्रा भोजन, खेतों और पृथ्वी की मिट्टी के लिए कैसे हानिकारक है",
@@ -164,7 +163,6 @@
 	"home_link_author_coindesk": "CoinDesk",
 	"home_link_author_daniel_batten": "Daniel Batten",
 	"home_link_author_mit_technology_review": "MIT Technology Review",
-	"home_link_author_bitcoin_is_green": "BitcoinIs.Green",
 	"home_link_author_texas_am_university": "Texas A&M University",
 	"home_link_author_saifedean_ammous": "Saifedean Ammous",
 	"home_link_author_bitcoin_magazine": "Bitcoin Magazine",

@@ -180,7 +180,6 @@ Bitcoin uses a significant amount of energy, and this is a great thing for many 
 - Bitcoin helps stabilize energy grids with bitcoin mining.
 - Bitcoin reduces emissions from oil drilling.
 - Bitcoin uses less energy than Americans use for Christmas Lights each year.
-- Bitcoin is the greenest industry on Earth!
 
 **Sources**: Federal Reserve Economic Data (FRED), Bureau of Labor Statistics CPI, mempool.space, Bitcoin source code, Bitcoin whitepaper.
 
@@ -244,11 +243,11 @@ We're talking about Bitcoin: a new financial system that allows you to be your o
 
 ### Can Bitcoin Protect Me From Bank Runs?
 
-Yes, Bitcoin is a full reserve financial system.
+Yes — if you hold it yourself. When you hold bitcoin in your own wallet, you're not depositing your money in a bank. You are your own bank. No one can lend out your bitcoin without your knowledge, because you're the only one who can access it.
 
-Bank runs are impossible in Bitcoin as long as you withdraw your Bitcoin to your own wallet. Don't leave your bitcoin on an exchange or in a wrapper like a Bitcoin ETF.
+That protection only applies to self-custody. Bitcoin held on an exchange or in an ETF depends on someone else — and exchanges can fail just like banks. In 2022, the FTX exchange collapsed when customers rushed to withdraw and their funds weren't there.
 
-With Bitcoin, you can finally be in control of your money.
+Hold your own keys and you're truly in control of your money.
 
 **Sources**: FDIC Statistics at a Glance, FDIC SVB Press Release, FDIC Quarterly Banking Profile, Federal Reserve, Bitcoin whitepaper.
 
