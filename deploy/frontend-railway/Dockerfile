@@ -30,6 +30,13 @@ COPY --from=builder /build/public ./public
 COPY --from=builder /build/node_modules ./node_modules
 COPY --from=builder /build/package.json ./package.json
 COPY --from=builder /build/next.config.ts ./next.config.ts
+# Read from disk at request time (process.cwd()-relative), so they must
+# exist in the runtime image too:
+#   i18n/           -> lib/i18n/load-messages.ts, lib/schema/date-modified.ts
+#                      (on-demand renders: 404 page, opengraph-image routes)
+#   app/fonts/og/   -> lib/og/fonts.ts (Proxima Nova for OG images)
+COPY --from=builder /build/i18n ./i18n
+COPY --from=builder /build/app/fonts ./app/fonts
 
 EXPOSE 3000
 CMD ["npm", "run", "start"]
